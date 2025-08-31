@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Host+Grotesk:ital,wght@0,300..800;1,300..800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+/* Default pagination bullet */
+    .swiper-pagination .swiper-pagination-bullet {
+      width: 8px;
+      height: 8px;
+      background: #F4EAD8; /* gray-400 */
+      border-radius: 50%;
+      opacity: 1;
+      transition: all 0.3s ease-in-out;
+    }
+
+    /* Active pagination bullet */
+    .swiper-pagination .swiper-pagination-bullet-active {
+      width: 24px;
+      height: 8px;
+      border-radius: 9999px; /* full rounded */
+      background: #F4EAD8; /* teal-600 */
+    }
+
+
+  .custom-pagination{
+    position: static !important;
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+  }
+    .custom-pagination span {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background: #F4EAD8; /* gray */
+    border-radius: 50%;
+    transition: all 0.3s ease-in-out;
+    cursor: pointer;
+  }
+  .custom-pagination span.active {
+    width: 60px;
+    height: 8px;
+    border-radius: 9999px;
+    background: #F4EAD8; /* teal */
+  }
+
+
+
+  /* CountUp */
+
+@property --num-users {
+    syntax: "<integer>";
+    initial-value: 0;
+    inherits: false;
+  }
+  
+  @property --num-reg-users {
+    syntax: "<integer>";
+    initial-value: 0;
+    inherits: false;
+  }
+
+  @property --num-percent {
+    syntax: "<integer>";
+    initial-value: 0;
+    inherits: false;
+  }
+
+  
+  
+  @keyframes counter {
+    from {
+        --num-users: 0;
+        --num-reg-users: 0;
+        --num-percent:0;
+        --num-percents:0;
+    }
+    to {
+        --num-users: 500;
+        --num-reg-users: 40;
+        --num-percent:98;
+    }
+  }

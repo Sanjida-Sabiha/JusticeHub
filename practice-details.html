@@ -1,0 +1,761 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/svg+xml" href="assets/img/icon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JuticeHub || Practice Details Page</title>
+
+    <link rel="stylesheet" href="assets/css/style.css"> 
+    <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
+    <link rel="stylesheet" href="assets/css/aos.css">
+</head>
+<body class="bg-mainBg">
+    <!-- Header Area Start Here -->
+    <header
+        data-aos="zoom-in"
+                    data-aos-duration="1000"
+                    data-aos-offset="20"
+                    data-aos-once="true"
+    class="z-[999] relative py-5 md:bg-[position:0_78%] bg-[position:60%_78%] bg-cover bg-no-repeat w-full bg-bg_gradient" style="background-image: url('assets/img/404Page/bg-2.png');">
+        <div class="w-full h-full absolute bg-bg_gradient top-0 left-0 -z-10"></div>
+        <div class="container relative z-50">
+            <nav>
+                <div
+                class="flex justify-between items-center">
+                    <div>
+                        <a href="index.html">
+                            <img src="assets/img/logo.svg" alt="">
+                        </a>
+                    </div>
+
+                    <div class="lg:block hidden">
+                        <ul class="flex items-center gap-8">
+                            <li class="group relative w-max">
+                                <a href="index.html" class="text-base font-Host_Grotesk font-normal leading-6 text-spanColor transition ease-in-out duration-500">Home</a>
+                                <span class="absolute -bottom-1 left-0 w-0 transition-all duration-500 h-[2px] bg-spanColor group-hover:w-full"></span>
+                            
+                            </li>
+                            <li class="group relative w-max">
+                                <a href="about.html" class="text-base font-Host_Grotesk font-normal leading-6 text-spanColor transition ease-in-out duration-500">About Us</a>
+                                <span class="absolute -bottom-1 left-0 w-0 transition-all duration-500 h-[2px] bg-spanColor group-hover:w-full"></span>
+                            </li>
+                            <li class="group relative w-max">
+                                <a href="practice.html" class="text-base font-Host_Grotesk font-normal leading-6 text-spanColor transition ease-in-out duration-500">Practice Area</a>
+                                <span class="absolute -bottom-1 left-0 w-0 transition-all duration-500 h-[2px] bg-spanColor group-hover:w-full"></span>
+                            </li>
+                            <li class="group relative w-max">
+                                <a href="cases.html" class="text-base font-Host_Grotesk font-normal leading-6 text-spanColor transition ease-in-out duration-500">Cases</a>
+                                <span class="absolute -bottom-1 left-0 w-0 transition-all duration-500 h-[2px] bg-spanColor group-hover:w-full"></span>
+                            </li>
+                            <li class="py-1.5 group flex items-center relative" x-data="{ open: false }" @mouseenter="open = true" @mouseleave="open = false">
+                                <a href="#" onclick="event.preventDefault()" class="inline-flex items-center text-base font-Host_Grotesk font-normal text-spanColor"
+                                    @click.prevent="open = !open" :class="{ 'text-LavenderIndigo': open }">
+                                    Pages
+                                    <svg :class="{ 'rotate-180': open }" class="ml-2 transition-transform duration-200" xmlns="http://www.w3.org/2000/svg" width="11" height="6" fill="none" viewBox="0 0 11 6">
+                                        <path d="M1.5 1L5.5 5L9.5 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                </a>
+
+                                <!-- Dropdown content  -->
+                                <ul id="dropdown" class="shadow-xl absolute left-0 top-8 w-auto py-2 list-none bg-white rounded-md hidden z-[999] group-hover:block border border-borderColor" :class="{ 'block': open, 'hidden': !open }">
+                                    <!-- Dropdown items (fixed like Home/About style) -->
+                                    <li class="relative w-max">
+                                        <a href="practice-details.html"
+                                            class="peer block px-5 py-2 text-base font-Host_Grotesk font-normal leading-6 text-secondaryColor transition-all ease-in-out duration-500 hover:text-primaryColor">
+                                            Practice Area Details Page
+                                        </a>
+                                        <span class="absolute bottom-1 left-5 w-0 h-[1px] bg-primaryColor transition-all duration-500 peer-hover:w-[calc(100%-40px)]"></span>
+                                    </li>
+
+                                    <li class="relative w-max">
+                                        <a href="case-details.html"
+                                            class="peer block px-5 py-2 text-base font-Host_Grotesk font-normal leading-6 text-secondaryColor transition-all ease-in-out duration-500 hover:text-primaryColor">
+                                            Case Details Page
+                                        </a>
+                                        <span class="absolute bottom-1 left-5 w-0 h-[1px] bg-primaryColor transition-all duration-500 peer-hover:w-[calc(100%-40px)]"></span>
+                                    </li>
+
+                                    <li class="relative w-max">
+                                        <a href="attorney.html"
+                                            class="peer block px-5 py-2 text-base font-Host_Grotesk font-normal leading-6 text-secondaryColor transition-all ease-in-out duration-500 hover:text-primaryColor">
+                                            Attorneys Page
+                                        </a>
+                                        <span class="absolute bottom-1 left-5 w-0 h-[1px] bg-primaryColor transition-all duration-500 peer-hover:w-[calc(100%-40px)]"></span>
+                                    </li>
+
+                                    <li class="relative w-max">
+                                        <a href="attorney-details.html"
+                                            class="peer block px-5 py-2 text-base font-Host_Grotesk font-normal leading-6 text-secondaryColor transition-all ease-in-out duration-500 hover:text-primaryColor">
+                                            Attorney Details Page
+                                        </a>
+                                        <span class="absolute bottom-1 left-5 w-0 h-[1px] bg-primaryColor transition-all duration-500 peer-hover:w-[calc(100%-40px)]"></span>
+                                    </li>
+
+                                    <li class="relative w-max">
+                                        <a href="blog.html"
+                                            class="peer block px-5 py-2 text-base font-Host_Grotesk font-normal leading-6 text-secondaryColor transition-all ease-in-out duration-500 hover:text-primaryColor">
+                                            Blog Page
+                                        </a>
+                                        <span class="absolute bottom-1 left-5 w-0 h-[1px] bg-primaryColor transition-all duration-500 peer-hover:w-[calc(100%-40px)]"></span>
+                                    </li>
+
+                                    <li class="relative w-max">
+                                        <a href="blog-details.html"
+                                            class="peer block px-5 py-2 text-base font-Host_Grotesk font-normal leading-6 text-secondaryColor transition-all ease-in-out duration-500 hover:text-primaryColor">
+                                            Blog Details Page
+                                        </a>
+                                        <span class="absolute bottom-1 left-5 w-0 h-[1px] bg-primaryColor transition-all duration-500 peer-hover:w-[calc(100%-40px)]"></span>
+                                    </li>
+
+                                    <li class="relative w-max">
+                                        <a href="contact.html"
+                                            class="peer block px-5 py-2 text-base font-Host_Grotesk font-normal leading-6 text-secondaryColor transition-all ease-in-out duration-500 hover:text-primaryColor">
+                                            Contact
+                                        </a>
+                                        <span class="absolute bottom-1 left-5 w-0 h-[1px] bg-primaryColor transition-all duration-500 peer-hover:w-[calc(100%-40px)]"></span>
+                                    </li>
+
+                                    <li class="relative w-max">
+                                        <a href="404.html"
+                                            class="peer block px-5 py-2 text-base font-Host_Grotesk font-normal leading-6 text-secondaryColor transition-all ease-in-out duration-500 hover:text-primaryColor">
+                                            404 Page
+                                        </a>
+                                        <span class="absolute bottom-1 left-5 w-0 h-[1px] bg-primaryColor transition-all duration-500 peer-hover:w-[calc(100%-40px)]"></span>
+                                    </li>
+                                </ul>
+                            </li>   
+                        </ul>
+                    </div>
+
+                    <!-- Menu button for mobile -->
+                    <div class="flex items-center lg:hidden sm:block">
+                        <button id="mobileMenuButton" class="focus:outline-none">
+                            
+
+                            
+                            <svg id="menuIcon" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+
+                                <!-- Open Icon (3 lines) -->
+                                <path id="menuOpenIcon" d="M4 5H20 M4 12H20 M4 19H20"
+                                    stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+
+                                <!-- Close Icon (X) -->
+                                <path id="menuCloseIcon" class="hidden"
+                                    d="M6 18L18 6M6 6l12 12"
+                                    stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+
+                            </svg>
+
+                        </button>
+                    </div>
+
+                    <div class="lg:block hidden">
+                        <a href="contact.html" class="font-Host_Grotesk py-2.5 px-6 rounded-[100px] bg-spanColor font-medium text-base leading-6 text-primaryColor transition ease-in-out duration-500 hover:bg-btnColor">Get in Touch</a>
+                    </div>
+                </div>
+
+                <!-- Mobile Menu -->
+                <div id="mobileMenu" class="border border-borderColor bg-white shadow-btn hidden rounded-lg my-2 mx-4 py-7 transition-height transition-all duration-1000 ease-in-out overflow-hidden absolute inset-x-0 top-[50px] z-[999]">
+                    <div class="">
+                        <ul class="dropdown flex flex-col gap-y-5 px-5">
+                            <li class="group relative w-max">
+                                <a href="index.html" class="text-base font-Host_Grotesk font-normal leading-6 text-secondaryColor transition ease-in-out duration-500 hover:text-primaryColor hover:transition hover:ease-in-out hover:duration-500">Home</a>
+                                <span class="absolute -bottom-1 left-0 w-0 transition-all duration-500 h-[2px] bg-primaryColor group-hover:w-full"></span>
+                            
+                            </li>
+                            <li class="group relative w-max">
+                                <a href="about.html" class="text-base font-Host_Grotesk font-normal leading-6 text-secondaryColor transition ease-in-out duration-500 hover:text-primaryColor hover:transition hover:ease-in-out hover:duration-500">About Us</a>
+                                <span class="absolute -bottom-1 left-0 w-0 transition-all duration-500 h-[2px] bg-primaryColor group-hover:w-full"></span>
+                            </li>
+                            <li class="group relative w-max">
+                                <a href="practice.html" class="text-base font-Host_Grotesk font-normal leading-6 text-secondaryColor transition ease-in-out duration-500 hover:text-primaryColor hover:transition hover:ease-in-out hover:duration-500">Practice</a>
+                                <span class="absolute -bottom-1 left-0 w-0 transition-all duration-500 h-[2px] bg-primaryColor group-hover:w-full"></span>
+                            </li>
+                            <li class="group relative w-max">
+                                <a href="cases.html" class="text-base font-Host_Grotesk font-normal leading-6 text-secondaryColor transition ease-in-out duration-500 hover:text-primaryColor hover:transition hover:ease-in-out hover:duration-500">Cases</a>
+                                <span class="absolute -bottom-1 left-0 w-0 transition-all duration-500 h-[2px] bg-primaryColor group-hover:w-full"></span>
+                            </li>
+                            <li class=" group relative">
+                                <!-- Icon added here for the mobile menu -->
+                                <a href="javascript:void(0);" id="mobileFeaturesToggle" class=" pb-5 flex justify-between text-base font-Host_Grotesk font-normal leading-6 text-secondaryColor transition ease-in-out duration-500 hover:text-primaryColor hover:transition hover:ease-in-out hover:duration-500 items-center">
+                                    Pages
+                                    <svg id="mobileDropdownIcon" class="ml-2 transition-transform duration-200" xmlns="http://www.w3.org/2000/svg" width="11" height="6" fill="none" viewBox="0 0 11 6">
+                                        <path d="M1.5 1L5.5 5L9.5 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                                    </svg>
+                                </a>
+                                <ul id="mobileDropdownMenu" class="hidden bg-bg mb-5 rounded-md shadow-2xl bg-white">
+                                    <!-- Dropdown items -->
+                                    <li class="relative w-max">
+                                        <a href="practice-details.html"
+                                            class="peer block px-5 py-2 text-base font-Host_Grotesk font-normal leading-6 text-secondaryColor transition-all ease-in-out duration-500 hover:text-primaryColor">
+                                            Practice Area Details Page
+                                        </a>
+                                        <span class="absolute bottom-1 left-5 w-0 h-[1px] bg-primaryColor transition-all duration-500 peer-hover:w-[calc(100%-40px)]"></span>
+                                    </li>
+
+                                    <li class="relative w-max">
+                                        <a href="case-details.html"
+                                            class="peer block px-5 py-2 text-base font-Host_Grotesk font-normal leading-6 text-secondaryColor transition-all ease-in-out duration-500 hover:text-primaryColor">
+                                            Case Details Page
+                                        </a>
+                                        <span class="absolute bottom-1 left-5 w-0 h-[1px] bg-primaryColor transition-all duration-500 peer-hover:w-[calc(100%-40px)]"></span>
+                                    </li>
+
+                                    <li class="relative w-max">
+                                        <a href="attorney.html"
+                                            class="peer block px-5 py-2 text-base font-Host_Grotesk font-normal leading-6 text-secondaryColor transition-all ease-in-out duration-500 hover:text-primaryColor">
+                                            Attorneys Page
+                                        </a>
+                                        <span class="absolute bottom-1 left-5 w-0 h-[1px] bg-primaryColor transition-all duration-500 peer-hover:w-[calc(100%-40px)]"></span>
+                                    </li>
+
+                                    <li class="relative w-max">
+                                        <a href="attorney-details.html"
+                                            class="peer block px-5 py-2 text-base font-Host_Grotesk font-normal leading-6 text-secondaryColor transition-all ease-in-out duration-500 hover:text-primaryColor">
+                                            Attorney Details Page
+                                        </a>
+                                        <span class="absolute bottom-1 left-5 w-0 h-[1px] bg-primaryColor transition-all duration-500 peer-hover:w-[calc(100%-40px)]"></span>
+                                    </li>
+
+                                    <li class="relative w-max">
+                                        <a href="blog.html"
+                                            class="peer block px-5 py-2 text-base font-Host_Grotesk font-normal leading-6 text-secondaryColor transition-all ease-in-out duration-500 hover:text-primaryColor">
+                                            Blog Page
+                                        </a>
+                                        <span class="absolute bottom-1 left-5 w-0 h-[1px] bg-primaryColor transition-all duration-500 peer-hover:w-[calc(100%-40px)]"></span>
+                                    </li>
+
+                                    <li class="relative w-max">
+                                        <a href="blog-details.html"
+                                            class="peer block px-5 py-2 text-base font-Host_Grotesk font-normal leading-6 text-secondaryColor transition-all ease-in-out duration-500 hover:text-primaryColor">
+                                            Blog Details Page
+                                        </a>
+                                        <span class="absolute bottom-1 left-5 w-0 h-[1px] bg-primaryColor transition-all duration-500 peer-hover:w-[calc(100%-40px)]"></span>
+                                    </li>
+
+                                    <li class="relative w-max">
+                                        <a href="contact.html"
+                                            class="peer block px-5 py-2 text-base font-Host_Grotesk font-normal leading-6 text-secondaryColor transition-all ease-in-out duration-500 hover:text-primaryColor">
+                                            Contact
+                                        </a>
+                                        <span class="absolute bottom-1 left-5 w-0 h-[1px] bg-primaryColor transition-all duration-500 peer-hover:w-[calc(100%-40px)]"></span>
+                                    </li>
+
+                                    <li class="relative w-max">
+                                        <a href="404.html"
+                                            class="peer block px-5 py-2 text-base font-Host_Grotesk font-normal leading-6 text-secondaryColor transition-all ease-in-out duration-500 hover:text-primaryColor">
+                                            404 Page
+                                        </a>
+                                        <span class="absolute bottom-1 left-5 w-0 h-[1px] bg-primaryColor transition-all duration-500 peer-hover:w-[calc(100%-40px)]"></span>
+                                    </li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="block text-center mt-7 lg:hidden px-4">
+                        <a href="contact.html" class="md:inline-block block text-center font-Host_Grotesk py-2.5 px-6 rounded-[100px] bg-spanColor font-medium text-base leading-6 text-primaryColor transition ease-in-out duration-500 hover:bg-btnColor">Get in Touch</a>
+                    </div>
+                </div>
+            </nav>
+
+            <div class="py-[150px] relative z-50">
+                <h2 class="text-center font-Host_Grotesk font-semibold md:text-80xl text-44xl leading-52 md:leading-80 text-spanColor -tracking-[0.02em]">Practice Details</h2>
+            </div>
+        </div>
+    </header>
+    <!-- Header Area End Here -->
+
+
+    <!-- Details Area Start Here -->
+    <section class="md:mt-[60px] mt-10">
+        <div class="container">
+            <div
+                
+                    data-aos="fade-down"
+                    data-aos-duration="1000"
+                    data-aos-offset="20"
+                    data-aos-once="true"
+            class="lg:w-844 w-full mx-auto">
+                <h4 class="font-Host_Grotesk font-semibold md:text-28xl text-24xl leading-34 md:leading-34 -tracking-[0.02em] text-primaryColor"><a href="practice.html">Family Law</a></h4>
+                <p class="font-Host_Grotesk font-semibold text-xl leading-7 text-primaryColor pt-5">Compassionate Legal Support for Life’s Most Personal Matters</p>
+                <p class="font-Host_Grotesk font-normal text-base leading-6 text-secondaryColor pt-5">At JusticeHub, we understand that family law cases can be emotionally charged, deeply personal, and legally complex. Whether you're going through a divorce, seeking custody of your children, or navigating financial support issues, our experienced family law attorneys are here to guide you with compassion, strategy, and unwavering advocacy. We are providing the best legal services for you.</p>
+                <img class="w-full md:pt-10 pt-5" src="assets/img/practicePage/details.png" alt=""> 
+                
+                <h4 class="font-Host_Grotesk font-semibold md:text-28xl text-24xl leading-34 md:leading-34 -tracking-[0.02em] text-primaryColor md:pt-10 pt-5">How We Help</h4>
+                <p class="font-Host_Grotesk font-normal text-base leading-6 text-secondaryColor pt-5">Our team takes a personalized approach to every case, ensuring your goals are understood and your rights are protected. We focus not only on legal solutions—but also on minimizing stress and creating paths toward long-term stability for you and your loved ones.</p>
+                
+            </div>
+        </div>
+    </section>
+    <!-- Details Area End Here -->
+
+    <!-- Services Area Start Here -->
+    <section class="lg:mt-[150px] md:mt-20 mt-10">
+        <div 
+            
+                    data-aos="fade-down"
+                    data-aos-duration="1000"
+                    data-aos-offset="20"
+                    data-aos-once="true"
+        class="container xl:px-0">
+            <div class="lg:w-[678px] w-full mx-auto text-center">
+                <h4 class="font-Host_Grotesk font-semibold md:text-60xl text-32xl leading-40 md:leading-68 text-primaryColor text-center -tracking-[0.02em]">Here is Our Family Law Services Include:</h4>
+            </div>
+
+            <div class="flex flex-wrap justify-center xl:justify-between gap-7 lg:mt-16 mt-8">
+                <!-- Card 1 -->
+                <div class="w-full lg:w-[408px] xl:w-[408px] border border-borderColor rounded-2xl md:p-7 p-4">
+                    <span class="rounded-full bg-btnColor w-12 h-12 flex justify-center items-center font-Host_Grotesk font-medium text-lg leading-7 text-primaryColor">1</span>
+                    <h4 class="pt-7 font-Host_Grotesk font-semibold text-xl xl:text-24xl leading-8 xl:leading-32 text-primaryColor">Divorce & Separation</h4>
+                    <p class="font-Host_Grotesk font-normal text-base leading-6 text-secondaryColor pt-3">We handle all types of divorce—contested, uncontested, and high-net-worth—with attention to asset division, alimony, and more.</p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="w-full lg:w-[408px] xl:w-[408px] border border-borderColor rounded-2xl md:p-7 p-4">
+                    <span class="rounded-full bg-btnColor w-12 h-12 flex justify-center items-center font-Host_Grotesk font-medium text-lg leading-7 text-primaryColor">2</span>
+                    <h4 class="pt-7 font-Host_Grotesk font-semibold text-xl xl:text-24xl leading-8 xl:leading-32 text-primaryColor">Child Custody & Visitation</h4>
+                    <p class="font-Host_Grotesk font-normal text-base leading-6 text-secondaryColor pt-3">We fight to ensure your parental rights are protected and that custody arrangements reflect your child’s best interests.</p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="w-full lg:w-[408px] xl:w-[408px] border border-borderColor rounded-2xl md:p-7 p-4">
+                    <span class="rounded-full bg-btnColor w-12 h-12 flex justify-center items-center font-Host_Grotesk font-medium text-lg leading-7 text-primaryColor">3</span>
+                    <h4 class="pt-7 font-Host_Grotesk font-semibold text-xl xl:text-24xl leading-8 xl:leading-32 text-primaryColor">Child Support & Spousal Support</h4>
+                    <p class="font-Host_Grotesk font-normal text-base leading-6 text-secondaryColor pt-3">Our attorneys work to ensure fair and accurate financial support arrangements, whether you're paying or receiving.</p>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="w-full lg:w-[626px] xl:w-[626px] border border-borderColor rounded-2xl md:p-7 p-4">
+                    <span class="rounded-full bg-btnColor w-12 h-12 flex justify-center items-center font-Host_Grotesk font-medium text-lg leading-7 text-primaryColor">4</span>
+                    <h4 class="pt-7 font-Host_Grotesk font-semibold text-xl xl:text-24xl leading-8 xl:leading-32 text-primaryColor">Prenuptial & Postnuptial Agreements</h4>
+                    <p class="font-Host_Grotesk font-normal text-base leading-6 text-secondaryColor pt-3">We fight to ensure your parental rights are protected and that custody arrangements reflect your child’s best interests.</p>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="w-full lg:w-[626px] xl:w-[626px] border border-borderColor rounded-2xl md:p-7 p-4">
+                    <span class="rounded-full bg-btnColor w-12 h-12 flex justify-center items-center font-Host_Grotesk font-medium text-lg leading-7 text-primaryColor">5</span>
+                    <h4 class="pt-7 font-Host_Grotesk font-semibold text-xl xl:text-24xl leading-8 xl:leading-32 text-primaryColor">Guardianship & Adoption</h4>
+                    <p class="font-Host_Grotesk font-normal text-base leading-6 text-secondaryColor pt-3">Our attorneys work to ensure fair and accurate financial support arrangements, whether you're paying or receiving.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <!-- Services Area End Here -->
+
+    <!-- Choose Area Start Here -->
+    <section class="lg:mt-[150px] md:mt-20 mt-10">
+        <div class="container xl:px-0">
+            <div class="flex xl:flex-row flex-col justify-between items-center lg:gap-20 gap-7">
+                <img
+                    
+                    data-aos="zoom-in"
+                    data-aos-duration="1000"
+                    data-aos-offset="20"
+                    data-aos-once="true"
+                class="xl:w-600 w-full" src="assets/img/practicePage/img-7.png" alt="">
+
+                <div
+                    
+                    data-aos="fade-down"
+                    data-aos-duration="1000"
+                    data-aos-offset="20"
+                    data-aos-once="true"
+                class="xl:w-600 w-full">
+                    <h4 class="font-Host_Grotesk font-semibold md:text-60xl text-32xl leading-40 md:leading-68 text-primaryColor -tracking-[0.02em]">Why Choose Us for Family Law?</h4>
+                    <p class="font-Host_Grotesk font-normal md:text-lg text-base leading-6 md:leading-7 text-secondaryColor pt-5">When it comes to sensitive family issues, you deserve more than just legal advice—you deserve a team that genuinely cares.</p>
+                    <div>
+                        <ul class="mt-10">
+                            <li class="flex gap-3 items-center font-Host_Grotesk font-normal md:text-lg text-base leading-6 md:leading-7 text-primaryColor">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22C17.5228 22 22 17.5228 22 12Z" stroke="#D99E2F" stroke-width="1.5"/>
+                                    <path d="M8 12.5L10.5 15L16 9" stroke="#D99E2F" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                                Empathetic, Client-First Representation
+                            </li>
+
+                            <li class="mt-3 flex gap-3 items-center font-Host_Grotesk font-normal md:text-lg text-base leading-6 md:leading-7 text-primaryColor">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22C17.5228 22 22 17.5228 22 12Z" stroke="#D99E2F" stroke-width="1.5"/>
+                                    <path d="M8 12.5L10.5 15L16 9" stroke="#D99E2F" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                                Strategic Solutions for Complex Situations
+                            </li>
+
+                            <li class="mt-3 flex gap-3 items-center font-Host_Grotesk font-normal md:text-lg text-base leading-6 md:leading-7 text-primaryColor">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22C17.5228 22 22 17.5228 22 12Z" stroke="#D99E2F" stroke-width="1.5"/>
+                                    <path d="M8 12.5L10.5 15L16 9" stroke="#D99E2F" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                                Clear Communication, Every Step of the Way
+                            </li>
+
+                            <li class="mt-3 flex gap-3 items-center font-Host_Grotesk font-normal md:text-lg text-base leading-6 md:leading-7 text-primaryColor">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22C17.5228 22 22 17.5228 22 12Z" stroke="#D99E2F" stroke-width="1.5"/>
+                                    <path d="M8 12.5L10.5 15L16 9" stroke="#D99E2F" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                                Proven Results in and out of the Courtroom
+                            </li>
+                        </ul>
+
+                        <div class="bg-white border-l-4 border-[#D99E2F] rounded-lg p-5 mt-5">
+                            <p class=" font-Host_Grotesk font-normal md:text-lg text-base leading-6 md:leading-7 text-primaryColor">Because when it comes to family law, the stakes are personal. Your future, your children, your peace of mind—we fight for it all.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Choose Area End Here -->
+
+    <!-- Slider Area Start Here -->
+    <section class="lg:mt-[150px] md:mt-20 mt-10 bg-cover bg-center bg-no-repeat relative w-full" style="background-image: url('assets/img/homePage/slide-bg.png');">
+        <div class="w-full h-full absolute bg-bg_slide top-0 left-0 -z-10"></div>
+        <div
+            
+                    data-aos="fade-down"
+                    data-aos-duration="1000"
+                    data-aos-offset="20"
+                    data-aos-once="true"
+        class="container md:px-[18px] px-0">
+            <div class="lg:pt-20 pt-10 lg:pb-7 pb-10">
+                <h2 class="font-Host_Grotesk font-semibold md:text-60xl text-32xl leading-40 md:leading-68 text-spanColor text-center -tracking-[0.02em]">What Our Clients Say</h2>
+                <p class="md:w-517 md:px-0 px-2 w-full mx-auto text-center font-Host_Grotesk font-normal text-lg leading-7 text-spanColor pt-5">We take pride in the trust our clients place in us. Here’s what a few of them had to say about their experience.</p>
+
+                <div class="lg:pt-[312px] pt-10 md:pl-0 pl-4">
+                    <div class="swiper">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide">
+                                <div class="bg-white p-5 rounded-2xl">
+                                    <div class="flex items-center gap-4">
+                                        <img src="assets/img/homePage/client/img-1.png" alt="">
+                                        <div>
+                                            <h4 class="font-Host_Grotesk font-medium text-base leading-6 text-primaryColor">Lana Rhoades</h4>
+                                            <div class="pt-1 flex gap-1 items-center">
+                                                <img src="assets/img/homePage/star.svg" alt="">
+                                                <span class="inline-block pt-1 font-Host_Grotesk font-normal text-sm leading-[14px] text-primaryColor">5.0</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <p class="pt-10 font-Host_Grotesk font-normal text-base leading-6 text-secondaryColor">“They handled my divorce case with professionalism and empathy. I felt supported every step of the way.”</p>
+                                    <h5 class="pt-10 font-Host_Grotesk font-normal text-base leading-6 text-secondaryColor">(Family Law Client)</h5>
+                                </div> 
+                            </div>
+
+                            <div class="swiper-slide">
+                                <div class="bg-white p-5 rounded-2xl">
+                                    <div class="flex items-center gap-4">
+                                        <img src="assets/img/homePage/client/img-2.png" alt="">
+                                        <div>
+                                            <h4 class="font-Host_Grotesk font-medium text-base leading-6 text-primaryColor">Angelo Mathews</h4>
+                                            <div class="pt-1 flex gap-1 items-center">
+                                                <img src="assets/img/homePage/star.svg" alt="">
+                                                <span class="inline-block pt-1 font-Host_Grotesk font-normal text-sm leading-[14px] text-primaryColor">5.0</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <p class="pt-10 font-Host_Grotesk font-normal text-base leading-6 text-secondaryColor">“They handled my divorce case with professionalism and empathy. I felt supported every step of the way.”</p>
+                                    <h5 class="pt-10 font-Host_Grotesk font-normal text-base leading-6 text-secondaryColor">(Family Law Client)</h5>
+                                </div> 
+                            </div>
+
+                            <div class="swiper-slide">
+                                <div class="bg-white p-5 rounded-2xl">
+                                    <div class="flex items-center gap-4">
+                                        <img src="assets/img/homePage/client/img-3.png" alt="">
+                                        <div>
+                                            <h4 class="font-Host_Grotesk font-medium text-base leading-6 text-primaryColor">John Doe</h4>
+                                            <div class="pt-1 flex gap-1 items-center">
+                                                <img src="assets/img/homePage/star.svg" alt="">
+                                                <span class="inline-block pt-1 font-Host_Grotesk font-normal text-sm leading-[14px] text-primaryColor">5.0</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <p class="pt-10 font-Host_Grotesk font-normal text-base leading-6 text-secondaryColor">“They handled my divorce case with professionalism and empathy. I felt supported every step of the way.”</p>
+                                    <h5 class="pt-10 font-Host_Grotesk font-normal text-base leading-6 text-secondaryColor">(Family Law Client)</h5>
+                                </div> 
+                            </div>
+
+                            <div class="swiper-slide">
+                                <div class="bg-white p-5 rounded-2xl">
+                                    <div class="flex items-center gap-4">
+                                        <img src="assets/img/homePage/client/img-1.png" alt="">
+                                        <div>
+                                            <h4 class="font-Host_Grotesk font-medium text-base leading-6 text-primaryColor">Lana Rhoades</h4>
+                                            <div class="pt-1 flex gap-1 items-center">
+                                                <img src="assets/img/homePage/star.svg" alt="">
+                                                <span class="inline-block pt-1 font-Host_Grotesk font-normal text-sm leading-[14px] text-primaryColor">5.0</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <p class="pt-10 font-Host_Grotesk font-normal text-base leading-6 text-secondaryColor">“They handled my divorce case with professionalism and empathy. I felt supported every step of the way.”</p>
+                                    <h5 class="pt-10 font-Host_Grotesk font-normal text-base leading-6 text-secondaryColor">(Family Law Client)</h5>
+                                </div> 
+                            </div>
+
+                            <div class="swiper-slide">
+                                <div class="bg-white p-5 rounded-2xl">
+                                    <div class="flex items-center gap-4">
+                                        <img src="assets/img/homePage/client/img-2.png" alt="">
+                                        <div>
+                                            <h4 class="font-Host_Grotesk font-medium text-base leading-6 text-primaryColor">Angelo Mathews</h4>
+                                            <div class="pt-1 flex gap-1 items-center">
+                                                <img src="assets/img/homePage/star.svg" alt="">
+                                                <span class="inline-block pt-1 font-Host_Grotesk font-normal text-sm leading-[14px] text-primaryColor">5.0</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <p class="pt-10 font-Host_Grotesk font-normal text-base leading-6 text-secondaryColor">“They handled my divorce case with professionalism and empathy. I felt supported every step of the way.”</p>
+                                    <h5 class="pt-10 font-Host_Grotesk font-normal text-base leading-6 text-secondaryColor">(Family Law Client)</h5>
+                                </div> 
+                            </div>
+                            
+                        </div>
+
+                        <!-- Navigation buttons and pagination -->
+                        <div class="flex w-[250px] justify-between mx-auto items-center md:gap-[30px] gap-4 mt-7 relative z-[999]">
+                            <button aria-label="Next slide" id="slider-next-uniques" class="bg-btnColor w-11 h-11 rounded-full flex justify-center items-center">
+                                <svg class="md:w-auto w-2" width="10" height="18" viewBox="0 0 10 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M9 1L1 9L9 17" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </button>
+
+                            <!-- Pagination Dots -->
+                            <div class="custom-pagination text-center w-auto"></div>
+
+                                
+                            <button aria-label="Previous slide" id="slider-previous-uniques" class="bg-btnColor w-11 h-11 rounded-full flex justify-center items-center">
+                                <svg class="md:w-auto w-2" width="10" height="18" viewBox="0 0 10 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M1 1L9 9L1 17" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </button>
+                        </div>
+                    </div> 
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Slider Area End Here -->
+
+    <!-- FAQ Area Start Here -->
+    <section class="lg:mt-[150px] md:mt-20 mt-10">
+        <div class="container xl:px-0">
+            <div
+                
+                    data-aos="fade-down"
+                    data-aos-duration="1000"
+                    data-aos-offset="20"
+                    data-aos-once="true"
+            class="flex lg:flex-row flex-col justify-between items-center">
+                <h2 class="lg:w-626 w-full font-Host_Grotesk font-semibold md:text-60xl text-32xl leading-40 md:leading-68 text-primaryColor -tracking-[0.02em]">Frequently Asked Questions</h2>
+                <p class="lg:pt-0 pt-4 lg:w-626 w-full font-Host_Grotesk font-normal text-lg leading-7 text-secondaryColor">We understand that reaching out to a law firm can come with a lot of questions. To help you feel informed and confident, we’ve answered some of the most common inquiries our clients have.</p>
+            </div>
+
+            <div class="flex xl:flex-row flex-col-reverse justify-between items-stretch lg:gap-20 gap-10 lg:mt-[60px] mt-10">
+                <div class="xl:w-626 w-full">
+                    <div x-data="{ openTab: 1, faqData: [
+                        {
+                            id: 1,
+                            question: 'What areas of law does your firm handle?',
+                            text: '1',
+                            answer: 'Our firm offers legal expertise across multiple practice areas including Personal Injury, Family Law, Criminal Defense, Civil Litigation, and Estate Planning. We are providing the best.'
+                        },
+                        {
+                            id: 2,
+                            question: 'Do you offer free consultations?',
+                            text: '2',
+                            answer: 'Our firm offers legal expertise across multiple practice areas including Personal Injury, Family Law, Criminal Defense, Civil Litigation, and Estate Planning. We are providing the best.'
+                        },
+                        {
+                            id: 3,
+                            question: 'How are your legal fees structured?',
+                            text: '3',
+                            answer: 'Our firm offers legal expertise across multiple practice areas including Personal Injury, Family Law, Criminal Defense, Civil Litigation, and Estate Planning. We are providing the best.'
+                        },
+                        {
+                            id: 4,
+                            question: 'Can I contact your firm for an emergency?',
+                            text: '4',
+                            answer: 'Our firm offers legal expertise across multiple practice areas including Personal Injury, Family Law, Criminal Defense, Civil Litigation, and Estate Planning. We are providing the best.'
+                        },
+
+                        {
+                            id: 5,
+                            question: 'What should I bring to my first visit?',
+                            text: '5',
+                            answer: 'Our firm offers legal expertise across multiple practice areas including Personal Injury, Family Law, Criminal Defense, Civil Litigation, and Estate Planning. We are providing the best.'
+                        },
+
+                                    
+                    ] }">
+                    <template x-for="(faq, index) in faqData" :key="index">
+                        <div data-aos="fade-down"
+                        data-aos-duration="1500"
+                        data-aos-offset="20"
+                        data-aos-once="true" class="mb-6 last:mb-0 border-[1.5px] border-[#DFE1E7] rounded-xl md:p-6 p-3 bg-white">
+                                <div 
+                                @click="openTab = openTab === faq.id ? -1 : faq.id" 
+                                class="w-full flex justify-between items-start md:items-center cursor-pointer gap-2.5 md:gap-4 text-left transition-colors duration-300"
+                                >
+                                <!-- Left side (number + question) -->
+                                <div class="flex items-center gap-2.5 md:gap-4">
+                                    <span 
+                                    x-text="faq.text" 
+                                    class="flex items-center justify-center w-8 aspect-square rounded-full bg-btnColor text-primaryColor font-Host_Grotesk font-medium text-sm leading-5"
+                                    ></span>
+
+                                    <h6 
+                                    x-text="faq.question" 
+                                    class="font-Host_Grotesk font-medium text-lg md:text-24xl leading-6 md:leading-32 text-primaryColor -tracking-[0.02em] 
+                                            w-auto md:w-[510px] lg:w-[90%] xl:w-[462px]"
+                                    ></h6>
+                                </div>
+
+                                    <!-- Right side (icons) -->
+                                    <div class="flex-shrink-0 mt-2 md:mt-0">
+                                        <!-- Minus icon (open state) -->
+                                        <svg 
+                                        x-show="openTab === faq.id" 
+                                        xmlns="http://www.w3.org/2000/svg" 
+                                        fill="none" viewBox="0 0 26 4" 
+                                        class="w-[18px] h-[18px]"
+                                        >
+                                        <path d="M1.33594 2H24.6693" stroke="#24221E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                        </svg>
+
+                                        <!-- Plus icon (closed state) -->
+                                        <svg 
+                                        x-show="openTab !== faq.id" 
+                                        xmlns="http://www.w3.org/2000/svg" 
+                                        fill="none" viewBox="0 0 40 40" 
+                                        class="w-[18px] h-[18px]"
+                                        >
+                                        <path d="M20 8.33398V31.6673" stroke="#24221E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                        <path d="M8.33594 20H31.6693" stroke="#24221E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                        </svg>
+                                    </div>
+                                </div>
+
+                                <div x-show="openTab === faq.id" class="pt-4 transition-all duration-300">
+                                    <p class="xl:w-[570px] w-full text-secondaryColor text-base font-Host_Grotesk text-left font-normal leading-6" x-html="faq.answer"></p>
+                                </div>
+                            </div>
+                        </template>
+                    </div>       
+                </div>
+
+                <img
+                    
+                    data-aos="zoom-in"
+                    data-aos-duration="1000"
+                    data-aos-offset="20"
+                    data-aos-once="true"
+                class="xl:w-626 w-full " src="assets/img/homePage/faq.png" alt="">
+            </div>
+        </div>
+    </section>
+    <!-- FAQ Area End Here -->
+
+    <!-- Footer Area Start Here -->
+    <footer class="bg-primaryColor lg:mt-[150px] md:mt-20 mt-10">
+        <div
+            
+                    data-aos="fade-down"
+                    data-aos-duration="1000"
+                    data-aos-offset="20"
+                    data-aos-once="true"
+        class="container xl:px-0">
+            <div class="lg:py-20 py-10">
+                <div class="lg:w-780 w-full mx-auto text-center">
+                    <h2 class="font-Host_Grotesk font-semibold md:text-60xl text-32xl leading-40 md:leading-68 -tracking-[0.02em] text-spanColor">Ready to Get the Legal Help You Deserve?</h2>
+                    <p class="md:w-[540px] w-full mx-auto font-Host_Grotesk font-normal text-base leading-6 text-[#CCC6BC] pt-5">Book your free consultation today. Let our team fight for your justice and peace of mind.</p>
+                    <div class="text-center">
+                        <a href="contact.html" class=" duration-500 hover:transform hover:scale-105 hover:transition hover:ease-in-out hover:duration-500 md:inline-block block py-4 px-12 font-Host_Grotesk font-medium text-lg leading-7 text-primaryColor bg-btnColor rounded-[100px] mt-10">Schedule a Consultation</a>
+                    </div>
+                </div>
+            </div>
+            <hr class="border-b border-[#706D66]"/>
+            <div class="lg:py-20 py-10">
+                <div class="flex xl:flex-row flex-col justify-between xl:gap-0 gap-10">
+                    <div class="xl:w-408 w-full">
+                        <a href="index.html">
+                            <img class="md:w-[150px]" src="assets/img/logo.svg" alt="">
+                        </a>
+                        <p class="pt-6 font-Host_Grotesk font-normal text-base leading-6 text-spanColor">Expert legal service and representation in Personal Injury, Family Law, Criminal Defense, and More.</p>
+                        <div class="w-[248px] flex justify-between gap-[18px] mt-6">
+                            <a href="#" class="group border border-[#706D66] w-12 h-12 flex justify-center items-center rounded-xl transition ease-in-out duration-500 hover:bg-btnColor hover:transition hover:ease-in-out hover:duration-500">
+                                <svg width="10" height="16" viewBox="0 0 10 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M9.34473 8.9995L9.86346 6.104H6.62096V4.225C6.62096 3.433 7.07375 2.6605 8.52608 2.6605H10V0.1955C10 0.1955 8.66262 0 7.38359 0C4.7135 0 2.96826 1.387 2.96826 3.8975V6.1045H0V9H2.96826V16H6.62096V9L9.34473 8.9995Z" fill="#F4EAD8" class="group-hover:fill-primaryColor group-hover:transition group-hover:ease-in-out group-hover:duration-500"/>
+                                </svg>
+                            </a>
+
+                            <a href="#" class="group border border-[#706D66] w-12 h-12 flex justify-center items-center rounded-xl transition ease-in-out duration-500 hover:bg-btnColor hover:transition hover:ease-in-out hover:duration-500">
+                                
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M8.00015 -0.000244141C5.82743 -0.000244141 5.55499 0.0089732 4.70168 0.0478909C3.85016 0.0867371 3.26861 0.221996 2.75973 0.419729C2.23365 0.624177 1.7875 0.897744 1.34275 1.34249C0.897988 1.78723 0.624421 2.23343 0.419997 2.7595C0.222217 3.26836 0.0870051 3.84991 0.0481112 4.70143C0.00919353 5.55474 0 5.82719 0 7.99991C0 10.1726 0.00919353 10.445 0.0481112 11.2983C0.0870051 12.1499 0.222217 12.7314 0.419997 13.2403C0.624445 13.7663 0.898012 14.2125 1.34275 14.6573C1.78752 15.102 2.23365 15.3756 2.75973 15.58C3.26861 15.7778 3.85016 15.913 4.70168 15.9519C5.55499 15.9908 5.82743 16 8.00015 16C10.1728 16 10.4453 15.9908 11.2986 15.9519C12.1501 15.913 12.7317 15.7778 13.2405 15.58C13.7666 15.3756 14.2127 15.102 14.6575 14.6573C15.1023 14.2125 15.3758 13.7663 15.5803 13.2403C15.778 12.7314 15.9133 12.1499 15.9521 11.2983C15.991 10.445 16.0003 10.1726 16.0003 7.99991C16.0003 5.82719 15.991 5.55474 15.9521 4.70143C15.9133 3.84991 15.778 3.26836 15.5803 2.7595C15.3758 2.23343 15.1023 1.78723 14.6575 1.34249C14.2127 0.897744 13.7666 0.624177 13.2405 0.419729C12.7317 0.221996 12.1501 0.0867371 11.2986 0.0478909C10.4453 0.0089732 10.1728 -0.000244141 8.00015 -0.000244141ZM8.00015 1.44121C10.1362 1.44121 10.3893 1.44938 11.2329 1.48787C12.0129 1.52343 12.4365 1.65376 12.7184 1.76332C13.0918 1.90846 13.3583 2.0818 13.6382 2.36175C13.9182 2.6417 14.0916 2.90822 14.2367 3.28163C14.3463 3.56353 14.4766 3.98715 14.5121 4.76715C14.5506 5.61074 14.5588 5.86377 14.5588 7.99989C14.5588 10.136 14.5506 10.389 14.5121 11.2326C14.4766 12.0126 14.3463 12.4362 14.2367 12.7181C14.0916 13.0916 13.9182 13.3581 13.6382 13.638C13.3583 13.918 13.0918 14.0913 12.7184 14.2365C12.4365 14.346 12.0129 14.4763 11.2329 14.5119C10.3894 14.5504 10.1364 14.5586 8.00013 14.5586C5.86385 14.5586 5.61089 14.5504 4.76739 14.5119C3.98737 14.4763 3.56378 14.346 3.2819 14.2365C2.90844 14.0913 2.64195 13.918 2.36202 13.638C2.08207 13.3581 1.9087 13.0916 1.76356 12.7181C1.654 12.4362 1.5237 12.0126 1.48811 11.2326C1.44962 10.389 1.44145 10.136 1.44145 7.99989C1.44145 5.86377 1.44962 5.61074 1.48811 4.76715C1.5237 3.98713 1.654 3.56353 1.76356 3.28165C1.9087 2.9082 2.08207 2.6417 2.362 2.36178C2.64195 2.0818 2.90846 1.90846 3.28187 1.76332C3.56378 1.65376 3.98739 1.52343 4.76739 1.48787C5.61098 1.44938 5.86402 1.44121 8.00013 1.44121" fill="#F4EAD8" class="group-hover:fill-primaryColor group-hover:transition group-hover:ease-in-out group-hover:duration-500"/>
+                                    <path d="M7.99882 10.667C6.526 10.667 5.33208 9.47309 5.33208 8.00032C5.33208 6.5275 6.526 5.33358 7.99882 5.33358C9.4716 5.33358 10.6655 6.5275 10.6655 8.00032C10.6655 9.47309 9.4716 10.667 7.99882 10.667ZM7.99882 3.89212C5.7299 3.89212 3.89062 5.7314 3.89062 8.00032C3.89062 10.2692 5.7299 12.1085 7.99882 12.1085C10.2677 12.1085 12.107 10.2692 12.107 8.00032C12.107 5.7314 10.2677 3.89212 7.99882 3.89212ZM13.2293 3.72981C13.2293 4.26003 12.7995 4.68982 12.2693 4.68982C11.7391 4.68982 11.3093 4.26003 11.3093 3.72981C11.3093 3.19961 11.7391 2.76978 12.2693 2.76978C12.7995 2.76978 13.2293 3.19961 13.2293 3.72981Z" fill="#F4EAD8" class="group-hover:fill-primaryColor group-hover:transition group-hover:ease-in-out group-hover:duration-500"/>
+                                </svg>
+                            </a>
+
+                            <a href="#" class="group border border-[#706D66] w-12 h-12 flex justify-center items-center rounded-xl transition ease-in-out duration-500 hover:bg-btnColor hover:transition hover:ease-in-out hover:duration-500">
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M9.52165 6.77486L15.4777 0H14.066L8.89582 5.88229L4.76436 0H0L6.2466 8.896L0 16H1.41166L6.87244 9.78743L11.2356 16H16L9.52165 6.77486ZM7.58885 8.97371L6.95596 8.088L1.91986 1.04H4.08793L8.15117 6.728L8.78406 7.61371L14.0672 15.008H11.8991L7.58885 8.97371Z" fill="#F4EAD8" class="group-hover:fill-primaryColor group-hover:transition group-hover:ease-in-out group-hover:duration-500"/>
+                                </svg>
+                            </a>
+
+                            <a href="#" class="group border border-[#706D66] w-12 h-12 flex justify-center items-center rounded-xl transition ease-in-out duration-500 hover:bg-btnColor hover:transition hover:ease-in-out hover:duration-500">
+                               
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path fill-rule="evenodd" clip-rule="evenodd" d="M5.9432 5.5752H8.9144V7.0552C9.3424 6.204 10.44 5.4392 12.0888 5.4392C15.2496 5.4392 16 7.1336 16 10.2424V16H12.8V10.9504C12.8 9.18 12.372 8.1816 11.2824 8.1816C9.7712 8.1816 9.1432 9.2576 9.1432 10.9496V16H5.9432V5.5752ZM0.456 15.864H3.656V5.4392H0.456V15.864ZM4.1144 2.04C4.11452 2.30822 4.06132 2.57379 3.95791 2.82127C3.85449 3.06875 3.70292 3.29321 3.512 3.4816C3.12512 3.8661 2.60145 4.08132 2.056 4.08C1.51151 4.07963 0.989049 3.86496 0.6016 3.4824C0.411369 3.29337 0.260309 3.06866 0.157075 2.82115C0.0538412 2.57363 0.000463305 2.30818 0 2.04C0 1.4984 0.216 0.98 0.6024 0.5976C0.989508 0.214527 1.51219 -0.000239369 2.0568 2.00212e-07C2.6024 2.00212e-07 3.1256 0.2152 3.512 0.5976C3.8976 0.98 4.1144 1.4984 4.1144 2.04Z" fill="#F4EAD8" class="group-hover:fill-primaryColor group-hover:transition group-hover:ease-in-out group-hover:duration-500"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="xl:w-[595px] w-full grid lg:grid-cols-3 md:grid-cols-2 grid-cols-1 lg:gap-0 gap-7">
+                        <div class="w-auto">
+                            <h4 class="font-Host Grotesk font-normal text-24xl leading-32 text-spanColor tracking-[-0.03em]">Quick links</h4>
+                            <ul class="mt-6">
+                                <li><a href="index.html" class="font-Host Grotesk font-normal text-[#CCC6BC] text-base leading-6">Home</a></li>
+                                <li class="pt-4"><a href="about.html" class="font-Host Grotesk font-normal text-[#CCC6BC] text-base leading-6">About Us</a></li>
+                                <li class="pt-4"><a href="practice.html" class="font-Host Grotesk font-normal text-[#CCC6BC] text-base leading-6">Practice Area</a></li>
+                                <li class="pt-4"><a href="cases.html" class="font-Host Grotesk font-normal text-[#CCC6BC] text-base leading-6">Cases</a></li>
+                                <li class="pt-4"><a href="attorney.html" class="font-Host Grotesk font-normal text-[#CCC6BC] text-base leading-6">Attorneys</a></li>
+                            </ul>
+                        </div>
+                        <div class="w-auto">
+                            <h4 class="font-Host Grotesk font-normal text-24xl leading-32 text-spanColor tracking-[-0.03em]">Company</h4>
+                            <ul class="mt-6">
+                                <li><a href="blog.html" class="font-Host Grotesk font-normal text-[#CCC6BC] text-base leading-6">Blog</a></li>
+                                <li class="pt-4"><a href="contact.html" class="font-Host Grotesk font-normal text-[#CCC6BC] text-base leading-6">Contact Us</a></li>
+                            </ul>
+                        </div>
+                        <div class="xl:w-[209px] md:w-[290px] w-full">
+                            <h4 class="font-Host Grotesk font-normal text-24xl leading-32 text-spanColor tracking-[-0.03em]">Location</h4>
+                            <p class="pt-6 font-Host Grotesk font-normal text-[#CCC6BC] text-base leading-6"><span class="text-spanColor">Address: </span>123 Property Ave, Dream City, LC 56789, United States</p>
+                            <p class="pt-4 font-Host Grotesk font-normal text-[#CCC6BC] text-base leading-6"><span class="text-spanColor">Email: </span>info@demoemail.com</p>
+                            <p class="pt-4 font-Host Grotesk font-normal text-[#CCC6BC] text-base leading-6"><span class="text-spanColor">Phone: </span>+1 (800) 123-4567</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <hr class="border-b border-[#706D66]"/>
+            <div class="justify-between flex md:flex-row flex-col md:gap-0 gap-4 items-center py-7">
+                <p class="font-Host_Grotesk font-normal text-base leading-6 text-spanColor">&copy;2025 company all rights reserved.</p>
+                <a href="#" class="font-Host_Grotesk font-normal text-base leading-6 text-spanColor">Terms & conditions</a>
+                <a href="#" class="font-Host_Grotesk font-normal text-base leading-6 text-spanColor">Privacy policy</a>
+            </div>
+        </div>
+    </footer>
+    <!-- Footer Area End Here -->
+
+    <script src="assets/js/alpine.min.js" defer></script>
+    <script src="assets/js/script.js"></script>
+    <script src="assets/js/swiper-bundle.min.js"></script>
+    <script src="assets/js/aos.js"></script>
+    <script src="assets/js/aos_script.js"></script>
+</body>
+</html>

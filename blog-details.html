@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/svg+xml" href="assets/img/icon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JuticeHub || Blog Post Page</title>
+
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/aos.css">
+</head>
+<body class="bg-mainBg">
+    <!-- Header Area Start Here -->
+    <header
+        data-aos="zoom-in"
+                    data-aos-duration="1000"
+                    data-aos-offset="20"
+                    data-aos-once="true"
+    class="z-[999] relative py-5 md:bg-[position:0_78%] bg-[position:60%_78%] bg-cover bg-no-repeat w-full bg-bg_gradient" style="background-image: url('assets/img/blogPage/blog-banner.jpg');">
+        <div class="w-full h-full absolute bg-bg_gradient top-0 left-0 -z-10"></div>
+        <div class="container relative z-50">
+            <nav>
+                <div
+                class="flex justify-between items-center">
+                    <div>
+                        <a href="index.html">
+                            <img src="assets/img/logo.svg" alt="">
+                        </a>
+                    </div>
+
+                    <div class="lg:block hidden">
+                        <ul class="flex items-center gap-8">
+                            <li class="group relative w-max">
+                                <a href="index.html" class="text-base font-Host_Grotesk font-normal leading-6 text-spanColor transition ease-in-out duration-500">Home</a>
+                                <span class="absolute -bottom-1 left-0 w-0 transition-all duration-500 h-[2px] bg-spanColor group-hover:w-full"></span>
+                            
+                            </li>
+                            <li class="group relative w-max">
+                                <a href="about.html" class="text-base font-Host_Grotesk font-normal leading-6 text-spanColor transition ease-in-out duration-500">About Us</a>
+                                <span class="absolute -bottom-1 left-0 w-0 transition-all duration-500 h-[2px] bg-spanColor group-hover:w-full"></span>
+                            </li>
+                            <li class="group relative w-max">
+                                <a href="practice.html" class="text-base font-Host_Grotesk font-normal leading-6 text-spanColor transition ease-in-out duration-500">Practice Area</a>
+                                <span class="absolute -bottom-1 left-0 w-0 transition-all duration-500 h-[2px] bg-spanColor group-hover:w-full"></span>
+                            </li>
+                            <li class="group relative w-max">
+                                <a href="cases.html" class="text-base font-Host_Grotesk font-normal leading-6 text-spanColor transition ease-in-out duration-500">Cases</a>
+                                <span class="absolute -bottom-1 left-0 w-0 transition-all duration-500 h-[2px] bg-spanColor group-hover:w-full"></span>
+                            </li>
+                            <li class="py-1.5 group flex items-center relative" x-data="{ open: false }" @mouseenter="open = true" @mouseleave="open = false">
+                                <a href="#" onclick="event.preventDefault()" class="inline-flex items-center text-base font-Host_Grotesk font-normal text-spanColor"
+                                    @click.prevent="open = !open" :class="{ 'text-LavenderIndigo': open }">
+                                    Pages
+                                    <svg :class="{ 'rotate-180': open }" class="ml-2 transition-transform duration-200" xmlns="http://www.w3.org/2000/svg" width="11" height="6" fill="none" viewBox="0 0 11 6">
+                                        <path d="M1.5 1L5.5 5L9.5 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                </a>
+
+                                <!-- Dropdown content  -->
+                                <ul id="dropdown" class="shadow-xl absolute left-0 top-8 w-auto py-2 list-none bg-white rounded-md hidden z-[999] group-hover:block border border-borderColor" :class="{ 'block': open, 'hidden': !open }">
+                                    <!-- Dropdown items (fixed like Home/About style) -->
+                                    <li class="relative w-max">
+                                        <a href="practice-details.html"
+                                            class="peer block px-5 py-2 text-base font-Host_Grotesk font-normal leading-6 text-secondaryColor transition-all ease-in-out duration-500 hover:text-primaryColor">
+                                            Practice Area Details Page
+                                        </a>
+                                        <span class="absolute bottom-1 left-5 w-0 h-[1px] bg-primaryColor transition-all duration-500 peer-hover:w-[calc(100%-40px)]"></span>
+                                    </li>
+
+                                    <li class="relative w-max">
+                                        <a href="case-details.html"
+                                            class="peer block px-5 py-2 text-base font-Host_Grotesk font-normal leading-6 text-secondaryColor transition-all ease-in-out duration-500 hover:text-primaryColor">
+                                            Case Details Page
+                                        </a>
+                                        <span class="absolute bottom-1 left-5 w-0 h-[1px] bg-primaryColor transition-all duration-500 peer-hover:w-[calc(100%-40px)]"></span>
+                                    </li>
+
+                                    <li class="relative w-max">
+                                        <a href="attorney.html"
+                                            class="peer block px-5 py-2 text-base font-Host_Grotesk font-normal leading-6 text-secondaryColor transition-all ease-in-out duration-500 hover:text-primaryColor">
+                                            Attorneys Page
+                                        </a>
+                                        <span class="absolute bottom-1 left-5 w-0 h-[1px] bg-primaryColor transition-all duration-500 peer-hover:w-[calc(100%-40px)]"></span>
+                                    </li>
+
+                                    <li class="relative w-max">
+                                        <a href="attorney-details.html"
+                                            class="peer block px-5 py-2 text-base font-Host_Grotesk font-normal leading-6 text-secondaryColor transition-all ease-in-out duration-500 hover:text-primaryColor">
+                                            Attorney Details Page
+                                        </a>
+                                        <span class="absolute bottom-1 left-5 w-0 h-[1px] bg-primaryColor transition-all duration-500 peer-hover:w-[calc(100%-40px)]"></span>
+                                    </li>
+
+                                    <li class="relative w-max">
+                                        <a href="blog.html"
+                                            class="peer block px-5 py-2 text-base font-Host_Grotesk font-normal leading-6 text-secondaryColor transition-all ease-in-out duration-500 hover:text-primaryColor">
+                                            Blog Page
+                                        </a>
+                                        <span class="absolute bottom-1 left-5 w-0 h-[1px] bg-primaryColor transition-all duration-500 peer-hover:w-[calc(100%-40px)]"></span>
+                                    </li>
+
+                                    <li class="relative w-max">
+                                        <a href="blog-details.html"
+                                            class="peer block px-5 py-2 text-base font-Host_Grotesk font-normal leading-6 text-secondaryColor transition-all ease-in-out duration-500 hover:text-primaryColor">
+                                            Blog Details Page
+                                        </a>
+                                        <span class="absolute bottom-1 left-5 w-0 h-[1px] bg-primaryColor transition-all duration-500 peer-hover:w-[calc(100%-40px)]"></span>
+                                    </li>
+
+                                    <li class="relative w-max">
+                                        <a href="contact.html"
+                                            class="peer block px-5 py-2 text-base font-Host_Grotesk font-normal leading-6 text-secondaryColor transition-all ease-in-out duration-500 hover:text-primaryColor">
+                                            Contact
+                                        </a>
+                                        <span class="absolute bottom-1 left-5 w-0 h-[1px] bg-primaryColor transition-all duration-500 peer-hover:w-[calc(100%-40px)]"></span>
+                                    </li>
+
+                                    <li class="relative w-max">
+                                        <a href="404.html"
+                                            class="peer block px-5 py-2 text-base font-Host_Grotesk font-normal leading-6 text-secondaryColor transition-all ease-in-out duration-500 hover:text-primaryColor">
+                                            404 Page
+                                        </a>
+                                        <span class="absolute bottom-1 left-5 w-0 h-[1px] bg-primaryColor transition-all duration-500 peer-hover:w-[calc(100%-40px)]"></span>
+                                    </li>
+                                </ul>
+                            </li>   
+                        </ul>
+                    </div>
+
+                    <!-- Menu button for mobile -->
+                    <div class="flex items-center lg:hidden sm:block">
+                        <button id="mobileMenuButton" class="focus:outline-none">
+                            
+
+                            
+                            <svg id="menuIcon" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+
+                                <!-- Open Icon (3 lines) -->
+                                <path id="menuOpenIcon" d="M4 5H20 M4 12H20 M4 19H20"
+                                    stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+
+                                <!-- Close Icon (X) -->
+                                <path id="menuCloseIcon" class="hidden"
+                                    d="M6 18L18 6M6 6l12 12"
+                                    stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+
+                            </svg>
+
+                        </button>
+                    </div>
+
+                    <div class="lg:block hidden">
+                        <a href="contact.html" class="font-Host_Grotesk py-2.5 px-6 rounded-[100px] bg-spanColor font-medium text-base leading-6 text-primaryColor transition ease-in-out duration-500 hover:bg-btnColor">Get in Touch</a>
+                    </div>
+                </div>
+
+                <!-- Mobile Menu -->
+                <div id="mobileMenu" class="border border-borderColor bg-white shadow-btn hidden rounded-lg my-2 mx-4 py-7 transition-height transition-all duration-1000 ease-in-out overflow-hidden absolute inset-x-0 top-[50px] z-[999]">
+                    <div class="">
+                        <ul class="dropdown flex flex-col gap-y-5 px-5">
+                            <li class="group relative w-max">
+                                <a href="index.html" class="text-base font-Host_Grotesk font-normal leading-6 text-secondaryColor transition ease-in-out duration-500 hover:text-primaryColor hover:transition hover:ease-in-out hover:duration-500">Home</a>
+                                <span class="absolute -bottom-1 left-0 w-0 transition-all duration-500 h-[2px] bg-primaryColor group-hover:w-full"></span>
+                            
+                            </li>
+                            <li class="group relative w-max">
+                                <a href="about.html" class="text-base font-Host_Grotesk font-normal leading-6 text-secondaryColor transition ease-in-out duration-500 hover:text-primaryColor hover:transition hover:ease-in-out hover:duration-500">About Us</a>
+                                <span class="absolute -bottom-1 left-0 w-0 transition-all duration-500 h-[2px] bg-primaryColor group-hover:w-full"></span>
+                            </li>
+                            <li class="group relative w-max">
+                                <a href="practice.html" class="text-base font-Host_Grotesk font-normal leading-6 text-secondaryColor transition ease-in-out duration-500 hover:text-primaryColor hover:transition hover:ease-in-out hover:duration-500">Practice</a>
+                                <span class="absolute -bottom-1 left-0 w-0 transition-all duration-500 h-[2px] bg-primaryColor group-hover:w-full"></span>
+                            </li>
+                            <li class="group relative w-max">
+                                <a href="cases.html" class="text-base font-Host_Grotesk font-normal leading-6 text-secondaryColor transition ease-in-out duration-500 hover:text-primaryColor hover:transition hover:ease-in-out hover:duration-500">Cases</a>
+                                <span class="absolute -bottom-1 left-0 w-0 transition-all duration-500 h-[2px] bg-primaryColor group-hover:w-full"></span>
+                            </li>
+                            <li class=" group relative">
+                                <!-- Icon added here for the mobile menu -->
+                                <a href="javascript:void(0);" id="mobileFeaturesToggle" class=" pb-5 flex justify-between text-base font-Host_Grotesk font-normal leading-6 text-secondaryColor transition ease-in-out duration-500 hover:text-primaryColor hover:transition hover:ease-in-out hover:duration-500 items-center">
+                                    Pages
+                                    <svg id="mobileDropdownIcon" class="ml-2 transition-transform duration-200" xmlns="http://www.w3.org/2000/svg" width="11" height="6" fill="none" viewBox="0 0 11 6">
+                                        <path d="M1.5 1L5.5 5L9.5 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                                    </svg>
+                                </a>
+                                <ul id="mobileDropdownMenu" class="hidden bg-bg mb-5 rounded-md shadow-2xl bg-white">
+                                    <!-- Dropdown items -->
+                                    <li class="relative w-max">
+                                        <a href="practice-details.html"
+                                            class="peer block px-5 py-2 text-base font-Host_Grotesk font-normal leading-6 text-secondaryColor transition-all ease-in-out duration-500 hover:text-primaryColor">
+                                            Practice Area Details Page
+                                        </a>
+                                        <span class="absolute bottom-1 left-5 w-0 h-[1px] bg-primaryColor transition-all duration-500 peer-hover:w-[calc(100%-40px)]"></span>
+                                    </li>
+
+                                    <li class="relative w-max">
+                                        <a href="case-details.html"
+                                            class="peer block px-5 py-2 text-base font-Host_Grotesk font-normal leading-6 text-secondaryColor transition-all ease-in-out duration-500 hover:text-primaryColor">
+                                            Case Details Page
+                                        </a>
+                                        <span class="absolute bottom-1 left-5 w-0 h-[1px] bg-primaryColor transition-all duration-500 peer-hover:w-[calc(100%-40px)]"></span>
+                                    </li>
+
+                                    <li class="relative w-max">
+                                        <a href="attorney.html"
+                                            class="peer block px-5 py-2 text-base font-Host_Grotesk font-normal leading-6 text-secondaryColor transition-all ease-in-out duration-500 hover:text-primaryColor">
+                                            Attorneys Page
+                                        </a>
+                                        <span class="absolute bottom-1 left-5 w-0 h-[1px] bg-primaryColor transition-all duration-500 peer-hover:w-[calc(100%-40px)]"></span>
+                                    </li>
+
+                                    <li class="relative w-max">
+                                        <a href="attorney-details.html"
+                                            class="peer block px-5 py-2 text-base font-Host_Grotesk font-normal leading-6 text-secondaryColor transition-all ease-in-out duration-500 hover:text-primaryColor">
+                                            Attorney Details Page
+                                        </a>
+                                        <span class="absolute bottom-1 left-5 w-0 h-[1px] bg-primaryColor transition-all duration-500 peer-hover:w-[calc(100%-40px)]"></span>
+                                    </li>
+
+                                    <li class="relative w-max">
+                                        <a href="blog.html"
+                                            class="peer block px-5 py-2 text-base font-Host_Grotesk font-normal leading-6 text-secondaryColor transition-all ease-in-out duration-500 hover:text-primaryColor">
+                                            Blog Page
+                                        </a>
+                                        <span class="absolute bottom-1 left-5 w-0 h-[1px] bg-primaryColor transition-all duration-500 peer-hover:w-[calc(100%-40px)]"></span>
+                                    </li>
+
+                                    <li class="relative w-max">
+                                        <a href="blog-details.html"
+                                            class="peer block px-5 py-2 text-base font-Host_Grotesk font-normal leading-6 text-secondaryColor transition-all ease-in-out duration-500 hover:text-primaryColor">
+                                            Blog Details Page
+                                        </a>
+                                        <span class="absolute bottom-1 left-5 w-0 h-[1px] bg-primaryColor transition-all duration-500 peer-hover:w-[calc(100%-40px)]"></span>
+                                    </li>
+
+                                    <li class="relative w-max">
+                                        <a href="contact.html"
+                                            class="peer block px-5 py-2 text-base font-Host_Grotesk font-normal leading-6 text-secondaryColor transition-all ease-in-out duration-500 hover:text-primaryColor">
+                                            Contact
+                                        </a>
+                                        <span class="absolute bottom-1 left-5 w-0 h-[1px] bg-primaryColor transition-all duration-500 peer-hover:w-[calc(100%-40px)]"></span>
+                                    </li>
+
+                                    <li class="relative w-max">
+                                        <a href="404.html"
+                                            class="peer block px-5 py-2 text-base font-Host_Grotesk font-normal leading-6 text-secondaryColor transition-all ease-in-out duration-500 hover:text-primaryColor">
+                                            404 Page
+                                        </a>
+                                        <span class="absolute bottom-1 left-5 w-0 h-[1px] bg-primaryColor transition-all duration-500 peer-hover:w-[calc(100%-40px)]"></span>
+                                    </li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="block text-center mt-7 lg:hidden px-4">
+                        <a href="contact.html" class="md:inline-block block text-center font-Host_Grotesk py-2.5 px-6 rounded-[100px] bg-spanColor font-medium text-base leading-6 text-primaryColor transition ease-in-out duration-500 hover:bg-btnColor">Get in Touch</a>
+                    </div>
+                </div>
+            </nav>
+
+            <div class="lg:pt-[576px] pt-[250px] md:pb-20 pb-7 relative z-50">
+                <h2 class="font-Host_Grotesk font-semibold md:text-80xl text-44xl leading-52 md:leading-80 text-spanColor -tracking-[0.02em]">Top 5 Mistakes to Avoid When Writing Your Will</h2>
+            </div>
+        </div>
+    </header>
+    <!-- Header Area End Here -->
+
+
+    <!-- Blog Post Area Start Here -->
+    <section class="md:mt-[60px] mt-10">
+        <div
+            
+                    data-aos="fade-down"
+                    data-aos-duration="1000"
+                    data-aos-offset="20"
+                    data-aos-once="true"
+        class="container xl:px-0">
+            <div class="lg:w-844 w-full mx-auto">
+                <div class="flex md:flex-row flex-col justify-between md:items-center md:gap-0 gap-4">
+                    <h4 class="font-Host_Grotesk font-normal text-base leading-6 text-secondaryColor">July 3, 2025</h4>
+                
+                    <div class="flex justify-between items-center md:gap-6">
+                        <h4 class="font-Host_Grotesk font-normal text-base leading-6 text-primaryColor">Share Article</h4>
+                        <div class="flex justify-between gap-3">
+                            <a href="#" class="group border border-borderColor w-12 h-12 flex justify-center items-center rounded-full transition ease-in-out duration-500 hover:bg-btnColor hover:transition hover:ease-in-out hover:duration-500">
+                                <svg width="10" height="16" viewBox="0 0 10 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M9.34473 8.9995L9.86346 6.104H6.62096V4.225C6.62096 3.433 7.07375 2.6605 8.52608 2.6605H10V0.1955C10 0.1955 8.66262 0 7.38359 0C4.7135 0 2.96826 1.387 2.96826 3.8975V6.1045H0V9H2.96826V16H6.62096V9L9.34473 8.9995Z" fill="#24221E"/>
+                                </svg>
+                            </a>
+
+                            <a href="#" class="group border border-borderColor w-12 h-12 flex justify-center items-center rounded-full transition ease-in-out duration-500 hover:bg-btnColor hover:transition hover:ease-in-out hover:duration-500">
+                                
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M8.00015 -0.000244141C5.82743 -0.000244141 5.55499 0.0089732 4.70168 0.0478909C3.85016 0.0867371 3.26861 0.221996 2.75973 0.419729C2.23365 0.624177 1.7875 0.897744 1.34275 1.34249C0.897988 1.78723 0.624421 2.23343 0.419997 2.7595C0.222217 3.26836 0.0870051 3.84991 0.0481112 4.70143C0.00919353 5.55474 0 5.82719 0 7.99991C0 10.1726 0.00919353 10.445 0.0481112 11.2983C0.0870051 12.1499 0.222217 12.7314 0.419997 13.2403C0.624445 13.7663 0.898012 14.2125 1.34275 14.6573C1.78752 15.102 2.23365 15.3756 2.75973 15.58C3.26861 15.7778 3.85016 15.913 4.70168 15.9519C5.55499 15.9908 5.82743 16 8.00015 16C10.1728 16 10.4453 15.9908 11.2986 15.9519C12.1501 15.913 12.7317 15.7778 13.2405 15.58C13.7666 15.3756 14.2127 15.102 14.6575 14.6573C15.1023 14.2125 15.3758 13.7663 15.5803 13.2403C15.778 12.7314 15.9133 12.1499 15.9521 11.2983C15.991 10.445 16.0003 10.1726 16.0003 7.99991C16.0003 5.82719 15.991 5.55474 15.9521 4.70143C15.9133 3.84991 15.778 3.26836 15.5803 2.7595C15.3758 2.23343 15.1023 1.78723 14.6575 1.34249C14.2127 0.897744 13.7666 0.624177 13.2405 0.419729C12.7317 0.221996 12.1501 0.0867371 11.2986 0.0478909C10.4453 0.0089732 10.1728 -0.000244141 8.00015 -0.000244141ZM8.00015 1.44121C10.1362 1.44121 10.3893 1.44938 11.2329 1.48787C12.0129 1.52343 12.4365 1.65376 12.7184 1.76332C13.0918 1.90846 13.3583 2.0818 13.6382 2.36175C13.9182 2.6417 14.0916 2.90822 14.2367 3.28163C14.3463 3.56353 14.4766 3.98715 14.5121 4.76715C14.5506 5.61074 14.5588 5.86377 14.5588 7.99989C14.5588 10.136 14.5506 10.389 14.5121 11.2326C14.4766 12.0126 14.3463 12.4362 14.2367 12.7181C14.0916 13.0916 13.9182 13.3581 13.6382 13.638C13.3583 13.918 13.0918 14.0913 12.7184 14.2365C12.4365 14.346 12.0129 14.4763 11.2329 14.5119C10.3894 14.5504 10.1364 14.5586 8.00013 14.5586C5.86385 14.5586 5.61089 14.5504 4.76739 14.5119C3.98737 14.4763 3.56378 14.346 3.2819 14.2365C2.90844 14.0913 2.64195 13.918 2.36202 13.638C2.08207 13.3581 1.9087 13.0916 1.76356 12.7181C1.654 12.4362 1.5237 12.0126 1.48811 11.2326C1.44962 10.389 1.44145 10.136 1.44145 7.99989C1.44145 5.86377 1.44962 5.61074 1.48811 4.76715C1.5237 3.98713 1.654 3.56353 1.76356 3.28165C1.9087 2.9082 2.08207 2.6417 2.362 2.36178C2.64195 2.0818 2.90846 1.90846 3.28187 1.76332C3.56378 1.65376 3.98739 1.52343 4.76739 1.48787C5.61098 1.44938 5.86402 1.44121 8.00013 1.44121" fill="#24221E"/>
+                                    <path d="M7.99882 10.667C6.526 10.667 5.33208 9.47309 5.33208 8.00032C5.33208 6.5275 6.526 5.33358 7.99882 5.33358C9.4716 5.33358 10.6655 6.5275 10.6655 8.00032C10.6655 9.47309 9.4716 10.667 7.99882 10.667ZM7.99882 3.89212C5.7299 3.89212 3.89062 5.7314 3.89062 8.00032C3.89062 10.2692 5.7299 12.1085 7.99882 12.1085C10.2677 12.1085 12.107 10.2692 12.107 8.00032C12.107 5.7314 10.2677 3.89212 7.99882 3.89212ZM13.2293 3.72981C13.2293 4.26003 12.7995 4.68982 12.2693 4.68982C11.7391 4.68982 11.3093 4.26003 11.3093 3.72981C11.3093 3.19961 11.7391 2.76978 12.2693 2.76978C12.7995 2.76978 13.2293 3.19961 13.2293 3.72981Z" fill="#24221E"/>
+                                </svg>
+                            </a>
+
+                            <a href="#" class="group border border-borderColor w-12 h-12 flex justify-center items-center rounded-full transition ease-in-out duration-500 hover:bg-btnColor hover:transition hover:ease-in-out hover:duration-500">
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M9.52165 6.77486L15.4777 0H14.066L8.89582 5.88229L4.76436 0H0L6.2466 8.896L0 16H1.41166L6.87244 9.78743L11.2356 16H16L9.52165 6.77486ZM7.58885 8.97371L6.95596 8.088L1.91986 1.04H4.08793L8.15117 6.728L8.78406 7.61371L14.0672 15.008H11.8991L7.58885 8.97371Z" fill="#24221E"/>
+                                </svg>
+                            </a>
+
+                            <a href="#" class="group border border-borderColor w-12 h-12 flex justify-center items-center rounded-full transition ease-in-out duration-500 hover:bg-btnColor hover:transition hover:ease-in-out hover:duration-500">
+                               
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path fill-rule="evenodd" clip-rule="evenodd" d="M5.9432 5.5752H8.9144V7.0552C9.3424 6.204 10.44 5.4392 12.0888 5.4392C15.2496 5.4392 16 7.1336 16 10.2424V16H12.8V10.9504C12.8 9.18 12.372 8.1816 11.2824 8.1816C9.7712 8.1816 9.1432 9.2576 9.1432 10.9496V16H5.9432V5.5752ZM0.456 15.864H3.656V5.4392H0.456V15.864ZM4.1144 2.04C4.11452 2.30822 4.06132 2.57379 3.95791 2.82127C3.85449 3.06875 3.70292 3.29321 3.512 3.4816C3.12512 3.8661 2.60145 4.08132 2.056 4.08C1.51151 4.07963 0.989049 3.86496 0.6016 3.4824C0.411369 3.29337 0.260309 3.06866 0.157075 2.82115C0.0538412 2.57363 0.000463305 2.30818 0 2.04C0 1.4984 0.216 0.98 0.6024 0.5976C0.989508 0.214527 1.51219 -0.000239369 2.0568 2.00212e-07C2.6024 2.00212e-07 3.1256 0.2152 3.512 0.5976C3.8976 0.98 4.1144 1.4984 4.1144 2.04Z" fill="#24221E"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="md:mt-10 mt-5">
+                    <h2 class="font-Host_Grotesk font-semibold md:text-28xl text-24xl leading-32 md:leading-34 -tracking-[0.02em] text-primaryColor">Introduction</h2>
+                    <p class="pt-4 font-Host_Grotesk font-normal text-base leading-6 text-secondaryColor">Creating a will is one of the most important steps you can take to protect your loved ones and ensure your wishes are honored after your passing. But a poorly written or outdated will can lead to confusion, delays, and even disputes in probate court.
+                        <br/>
+                        <br/>
+                    In this article, we’ll break down the top <span class="text-primaryColor font-semibold">5 common mistakes</span> people make when writing a will—and how you can avoid them with proper planning and legal guidance.</p>
+                </div>
+
+                <div class="md:mt-10 mt-5">
+                    <img src="assets/img/blogPage/blog-post_1.png" alt="">
+                </div>
+
+                <div class="md:mt-10 mt-5">
+                    <h2 class="font-Host_Grotesk font-semibold md:text-28xl text-24xl leading-32 md:leading-34 -tracking-[0.02em] text-primaryColor">1. Not Having a Will at All</h2>
+                    <p class="pt-4 font-Host_Grotesk font-normal text-base leading-6 text-secondaryColor">One of the biggest mistakes is not creating a will in the first place. Without a will, your estate is distributed according to state intestacy laws, which may not align with your wishes. This can cause unnecessary stress and conflict for your family.
+                        <br/>
+                        <br/>
+                    <span class="text-primaryColor font-semibold">Tip:</span> Even a simple will is better than none. It ensures you, not the state, decide how your assets are divided.</p>
+                </div>
+
+                <div class="md:mt-10 mt-5">
+                    <h2 class="font-Host_Grotesk font-semibold md:text-28xl text-24xl leading-32 md:leading-34 -tracking-[0.02em] text-primaryColor">2. Using DIY Templates Without Legal Review</h2>
+                    <p class="pt-4 font-Host_Grotesk font-normal text-base leading-6 text-secondaryColor">Online templates or handwritten wills can seem convenient, but they often leave out critical legal language or fail to meet state requirements. This can render the will invalid or open to legal challenges.
+                        <br/>
+                        <br/>
+                    <span class="text-primaryColor font-semibold">Tip:</span> Always have your will reviewed—or better yet, drafted—by an experienced estate planning attorney to ensure it complies with your state laws.</p>
+                </div>
+
+
+                <div class="md:mt-10 mt-5">
+                    <h2 class="font-Host_Grotesk font-semibold md:text-28xl text-24xl leading-32 md:leading-34 -tracking-[0.02em] text-primaryColor">3. Forgetting to Name a Backup Executor</h2>
+                    <p class="pt-4 font-Host_Grotesk font-normal text-base leading-6 text-secondaryColor">Naming an executor is important—but forgetting to name an alternate can create problems if your first choice is unable or unwilling to serve.
+                        <br/>
+                        <br/>
+                    <span class="text-primaryColor font-semibold">Tip:</span> Always name a secondary (and even tertiary) executor to ensure continuity in managing your estate.</p>
+                </div>
+
+                <div class="md:mt-10 mt-5">
+                    <h2 class="font-Host_Grotesk font-semibold md:text-28xl text-24xl leading-32 md:leading-34 -tracking-[0.02em] text-primaryColor">4. Not Updating Your Will After Major Life Changes</h2>
+                    <p class="pt-4 font-Host_Grotesk font-normal text-base leading-6 text-secondaryColor">Marriages, divorces, births, deaths, or major financial changes should trigger a will review. Failing to update your will can mean leaving out new beneficiaries—or unintentionally including people you no longer wish to inherit.
+                        <br/>
+                        <br/>
+                    <span class="text-primaryColor font-semibold">Tip:</span> Revisit your will at least every 3–5 years or after any significant life event.</p>
+                </div>
+
+                <div class="md:mt-10 mt-5">
+                    <h2 class="font-Host_Grotesk font-semibold md:text-28xl text-24xl leading-32 md:leading-34 -tracking-[0.02em] text-primaryColor">5. Leaving Out Digital Assets or Personal Items</h2>
+                    <p class="pt-4 font-Host_Grotesk font-normal text-base leading-6 text-secondaryColor">Many people focus on financial accounts and property but forget to include instructions for digital assets (like online accounts) or sentimental items (like heirlooms or letters). This can lead to confusion or disputes among heirs.
+                        <br/>
+                        <br/>
+                    <span class="text-primaryColor font-semibold">Tip:</span> Make a detailed list of personal and digital assets and specify how you want them distributed.</p>
+                </div>
+
+                <div class="md:mt-10 mt-5">
+                    <h2 class="font-Host_Grotesk font-semibold md:text-28xl text-24xl leading-32 md:leading-34 -tracking-[0.02em] text-primaryColor">Conclusion</h2>
+                    <p class="pt-4 font-Host_Grotesk font-normal text-base leading-6 text-secondaryColor">Your will is more than a legal document—it’s your voice when you’re no longer here. By avoiding these common mistakes, you can create a will that clearly reflects your wishes and protects the people who matter most.</p>
+                </div>
+
+                <div class="md:mt-10 mt-5 bg-white p-7 border border-borderColor rounded-2xl">
+                    <h2 class="font-Host_Grotesk font-bold md:text-28xl text-24xl leading-32 md:leading-34 text-primaryColor">About the Author</h2>
+                    <div class="flex md:flex-row flex-col justify-between md:items-center md:gap-0 gap-7 mt-[30px]">
+                        <div class="flex gap-3 items-center">
+                            <img src="assets/img/blogPage/user.svg" alt="">
+                            <h4 class="font-Host_Grotesk font-semibold text-lg leading-7 text-primaryColor">Jane D. Carter 
+                                <span class="block font-normal text-sm leading-5 text-secondaryColor pt-1">Senior Partner – Family & Civil Law</span>
+                            </h4>
+                        </div>
+                        <div class="flex gap-3">
+                            <a href="#" class="group border border-borderColor w-12 h-12 flex justify-center items-center rounded-full transition ease-in-out duration-500 hover:bg-btnColor hover:transition hover:ease-in-out hover:duration-500">
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M9.52165 6.77486L15.4777 0H14.066L8.89582 5.88229L4.76436 0H0L6.2466 8.896L0 16H1.41166L6.87244 9.78743L11.2356 16H16L9.52165 6.77486ZM7.58885 8.97371L6.95596 8.088L1.91986 1.04H4.08793L8.15117 6.728L8.78406 7.61371L14.0672 15.008H11.8991L7.58885 8.97371Z" fill="#24221E"/>
+                                </svg>
+                            </a>
+
+                            <a href="#" class="group border border-borderColor w-12 h-12 flex justify-center items-center rounded-full transition ease-in-out duration-500 hover:bg-btnColor hover:transition hover:ease-in-out hover:duration-500">
+                               
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path fill-rule="evenodd" clip-rule="evenodd" d="M5.9432 5.5752H8.9144V7.0552C9.3424 6.204 10.44 5.4392 12.0888 5.4392C15.2496 5.4392 16 7.1336 16 10.2424V16H12.8V10.9504C12.8 9.18 12.372 8.1816 11.2824 8.1816C9.7712 8.1816 9.1432 9.2576 9.1432 10.9496V16H5.9432V5.5752ZM0.456 15.864H3.656V5.4392H0.456V15.864ZM4.1144 2.04C4.11452 2.30822 4.06132 2.57379 3.95791 2.82127C3.85449 3.06875 3.70292 3.29321 3.512 3.4816C3.12512 3.8661 2.60145 4.08132 2.056 4.08C1.51151 4.07963 0.989049 3.86496 0.6016 3.4824C0.411369 3.29337 0.260309 3.06866 0.157075 2.82115C0.0538412 2.57363 0.000463305 2.30818 0 2.04C0 1.4984 0.216 0.98 0.6024 0.5976C0.989508 0.214527 1.51219 -0.000239369 2.0568 2.00212e-07C2.6024 2.00212e-07 3.1256 0.2152 3.512 0.5976C3.8976 0.98 4.1144 1.4984 4.1144 2.04Z" fill="#24221E"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <p class="pt-4 font-Host_Grotesk font-normal text-base leading-6 text-secondaryColor">With over 15 years of legal experience, Jane specializes in family law, estate planning, and civil litigation. She is known for her compassionate client advocacy and strategic courtroom skill.</p>
+
+                    <div class="mt-[30px]">
+                        <a href="attorney-details.html" class="flex items-center md:justify-normal justify-center gap-2 font-Host_Grotesk font-medium text-lg leading-7 text-primaryColor group">
+                            View Profile
+                           
+                            <svg class="group-hover:transform group-hover:translate-x-2 transition ease-in-out duration-500 group-hover:transition group-hover:ease-in-out group-hover:duration-500" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M15.0001 17L20 12L15 7" stroke="#181612" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M4 12H20" stroke="#181612" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Blog Post Area End Here -->
+
+    <!-- Similar Blogs Area Start Here -->
+    <section class="lg:mt-[150px] md:mt-20 mt-10">
+        <div
+            
+                    data-aos="fade-down"
+                    data-aos-duration="1000"
+                    data-aos-offset="20"
+                    data-aos-once="true"
+        class="container">
+            <div>
+                <h2 class="font-Host_Grotesk font-semibold md:text-60xl text-32xl leading-40 md:leading-68 text-primaryColor -tracking-[0.02em]">Read Similar Blogs</h2>
+            </div>
+
+            <div class="grid lg:grid-cols-3 md:grid-cols-2 grid-cols-1 gap-7 lg:mt-[60px] mt-10">
+                <div>
+                    <img src="assets/img/blogPage/blog-1.png" alt="">
+                    <span class="block pt-4 font-Host_Grotesk font-normal text-base leading-6 text-secondaryColor">July 3, 2025</span>
+                    <h4><a href="blog.html" class="font-Host_Grotesk font-semibold text-primaryColor text-xl leading-7 pt-2 block transition ease-in-out duration-500 hover:text-secondaryColor hover:transition hover:ease-in-out hover:duration-500">How to Handle a Workplace Injury Claim Very Easily</a></h4>
+                    <p class="font-Host_Grotesk font-normal text-base leading-6 text-secondaryColor pt-2">If you’ve been injured on the job, you may be entitled to compensation. Learn the essential steps to take immediately after a workplace accident.</p>
+                </div>
+
+                <div>
+                    <img src="assets/img/blogPage/blog-2.png" alt="">
+                    <span class="block pt-4 font-Host_Grotesk font-normal text-base leading-6 text-secondaryColor">July 3, 2025</span>
+                    <h4><a href="blog.html" class="font-Host_Grotesk font-semibold text-primaryColor text-xl leading-7 pt-2 block transition ease-in-out duration-500 hover:text-secondaryColor hover:transition hover:ease-in-out hover:duration-500">Prenuptial Agreements: What You Should Know Before Saying “I Do”</a></h4>
+                    <p class="font-Host_Grotesk font-normal text-base leading-6 text-secondaryColor pt-2">If you’ve been injured on the job, you may be entitled to compensation. Learn the essential steps to take immediately after a workplace accident.</p>
+                </div>
+
+                <div>
+                    <img src="assets/img/blogPage/blog-3.png" alt="">
+                    <span class="block pt-4 font-Host_Grotesk font-normal text-base leading-6 text-secondaryColor">July 3, 2025</span>
+                    <h4><a href="blog.html" class="font-Host_Grotesk font-semibold text-primaryColor text-xl leading-7 pt-2 block transition ease-in-out duration-500 hover:text-secondaryColor hover:transition hover:ease-in-out hover:duration-500">The Expungement Process: Clearing Your Criminal Record</a></h4>
+                    <p class="font-Host_Grotesk font-normal text-base leading-6 text-secondaryColor pt-2">If you’ve been injured on the job, you may be entitled to compensation. Learn the essential steps to take immediately after a workplace accident.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Similar Blogs Area End Here -->
+
+
+    <!-- Footer Area Start Here -->
+    <footer class="bg-primaryColor lg:mt-[150px] md:mt-20 mt-10">
+        <div
+            
+                    data-aos="fade-down"
+                    data-aos-duration="1000"
+                    data-aos-offset="20"
+                    data-aos-once="true"
+        class="container xl:px-0">
+            <div class="lg:py-20 py-10">
+                <div class="lg:w-780 w-full mx-auto text-center">
+                    <h2 class="font-Host_Grotesk font-semibold md:text-60xl text-32xl leading-40 md:leading-68 -tracking-[0.02em] text-spanColor">Ready to Get the Legal Help You Deserve?</h2>
+                    <p class="md:w-[540px] w-full mx-auto font-Host_Grotesk font-normal text-base leading-6 text-[#CCC6BC] pt-5">Book your free consultation today. Let our team fight for your justice and peace of mind.</p>
+                    <div class="text-center">
+                        <a href="contact.html" class=" duration-500 hover:transform hover:scale-105 hover:transition hover:ease-in-out hover:duration-500 md:inline-block block py-4 px-12 font-Host_Grotesk font-medium text-lg leading-7 text-primaryColor bg-btnColor rounded-[100px] mt-10">Schedule a Consultation</a>
+                    </div>
+                </div>
+            </div>
+            <hr class="border-b border-[#706D66]"/>
+            <div class="lg:py-20 py-10">
+                <div class="flex xl:flex-row flex-col justify-between xl:gap-0 gap-10">
+                    <div class="xl:w-408 w-full">
+                        <a href="index.html">
+                            <img class="md:w-[150px]" src="assets/img/logo.svg" alt="">
+                        </a>
+                        <p class="pt-6 font-Host_Grotesk font-normal text-base leading-6 text-spanColor">Expert legal service and representation in Personal Injury, Family Law, Criminal Defense, and More.</p>
+                        <div class="w-[248px] flex justify-between gap-[18px] mt-6">
+                            <a href="#" class="group border border-[#706D66] w-12 h-12 flex justify-center items-center rounded-xl transition ease-in-out duration-500 hover:bg-btnColor hover:transition hover:ease-in-out hover:duration-500">
+                                <svg width="10" height="16" viewBox="0 0 10 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M9.34473 8.9995L9.86346 6.104H6.62096V4.225C6.62096 3.433 7.07375 2.6605 8.52608 2.6605H10V0.1955C10 0.1955 8.66262 0 7.38359 0C4.7135 0 2.96826 1.387 2.96826 3.8975V6.1045H0V9H2.96826V16H6.62096V9L9.34473 8.9995Z" fill="#F4EAD8" class="group-hover:fill-primaryColor group-hover:transition group-hover:ease-in-out group-hover:duration-500"/>
+                                </svg>
+                            </a>
+
+                            <a href="#" class="group border border-[#706D66] w-12 h-12 flex justify-center items-center rounded-xl transition ease-in-out duration-500 hover:bg-btnColor hover:transition hover:ease-in-out hover:duration-500">
+                                
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M8.00015 -0.000244141C5.82743 -0.000244141 5.55499 0.0089732 4.70168 0.0478909C3.85016 0.0867371 3.26861 0.221996 2.75973 0.419729C2.23365 0.624177 1.7875 0.897744 1.34275 1.34249C0.897988 1.78723 0.624421 2.23343 0.419997 2.7595C0.222217 3.26836 0.0870051 3.84991 0.0481112 4.70143C0.00919353 5.55474 0 5.82719 0 7.99991C0 10.1726 0.00919353 10.445 0.0481112 11.2983C0.0870051 12.1499 0.222217 12.7314 0.419997 13.2403C0.624445 13.7663 0.898012 14.2125 1.34275 14.6573C1.78752 15.102 2.23365 15.3756 2.75973 15.58C3.26861 15.7778 3.85016 15.913 4.70168 15.9519C5.55499 15.9908 5.82743 16 8.00015 16C10.1728 16 10.4453 15.9908 11.2986 15.9519C12.1501 15.913 12.7317 15.7778 13.2405 15.58C13.7666 15.3756 14.2127 15.102 14.6575 14.6573C15.1023 14.2125 15.3758 13.7663 15.5803 13.2403C15.778 12.7314 15.9133 12.1499 15.9521 11.2983C15.991 10.445 16.0003 10.1726 16.0003 7.99991C16.0003 5.82719 15.991 5.55474 15.9521 4.70143C15.9133 3.84991 15.778 3.26836 15.5803 2.7595C15.3758 2.23343 15.1023 1.78723 14.6575 1.34249C14.2127 0.897744 13.7666 0.624177 13.2405 0.419729C12.7317 0.221996 12.1501 0.0867371 11.2986 0.0478909C10.4453 0.0089732 10.1728 -0.000244141 8.00015 -0.000244141ZM8.00015 1.44121C10.1362 1.44121 10.3893 1.44938 11.2329 1.48787C12.0129 1.52343 12.4365 1.65376 12.7184 1.76332C13.0918 1.90846 13.3583 2.0818 13.6382 2.36175C13.9182 2.6417 14.0916 2.90822 14.2367 3.28163C14.3463 3.56353 14.4766 3.98715 14.5121 4.76715C14.5506 5.61074 14.5588 5.86377 14.5588 7.99989C14.5588 10.136 14.5506 10.389 14.5121 11.2326C14.4766 12.0126 14.3463 12.4362 14.2367 12.7181C14.0916 13.0916 13.9182 13.3581 13.6382 13.638C13.3583 13.918 13.0918 14.0913 12.7184 14.2365C12.4365 14.346 12.0129 14.4763 11.2329 14.5119C10.3894 14.5504 10.1364 14.5586 8.00013 14.5586C5.86385 14.5586 5.61089 14.5504 4.76739 14.5119C3.98737 14.4763 3.56378 14.346 3.2819 14.2365C2.90844 14.0913 2.64195 13.918 2.36202 13.638C2.08207 13.3581 1.9087 13.0916 1.76356 12.7181C1.654 12.4362 1.5237 12.0126 1.48811 11.2326C1.44962 10.389 1.44145 10.136 1.44145 7.99989C1.44145 5.86377 1.44962 5.61074 1.48811 4.76715C1.5237 3.98713 1.654 3.56353 1.76356 3.28165C1.9087 2.9082 2.08207 2.6417 2.362 2.36178C2.64195 2.0818 2.90846 1.90846 3.28187 1.76332C3.56378 1.65376 3.98739 1.52343 4.76739 1.48787C5.61098 1.44938 5.86402 1.44121 8.00013 1.44121" fill="#F4EAD8" class="group-hover:fill-primaryColor group-hover:transition group-hover:ease-in-out group-hover:duration-500"/>
+                                    <path d="M7.99882 10.667C6.526 10.667 5.33208 9.47309 5.33208 8.00032C5.33208 6.5275 6.526 5.33358 7.99882 5.33358C9.4716 5.33358 10.6655 6.5275 10.6655 8.00032C10.6655 9.47309 9.4716 10.667 7.99882 10.667ZM7.99882 3.89212C5.7299 3.89212 3.89062 5.7314 3.89062 8.00032C3.89062 10.2692 5.7299 12.1085 7.99882 12.1085C10.2677 12.1085 12.107 10.2692 12.107 8.00032C12.107 5.7314 10.2677 3.89212 7.99882 3.89212ZM13.2293 3.72981C13.2293 4.26003 12.7995 4.68982 12.2693 4.68982C11.7391 4.68982 11.3093 4.26003 11.3093 3.72981C11.3093 3.19961 11.7391 2.76978 12.2693 2.76978C12.7995 2.76978 13.2293 3.19961 13.2293 3.72981Z" fill="#F4EAD8" class="group-hover:fill-primaryColor group-hover:transition group-hover:ease-in-out group-hover:duration-500"/>
+                                </svg>
+                            </a>
+
+                            <a href="#" class="group border border-[#706D66] w-12 h-12 flex justify-center items-center rounded-xl transition ease-in-out duration-500 hover:bg-btnColor hover:transition hover:ease-in-out hover:duration-500">
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M9.52165 6.77486L15.4777 0H14.066L8.89582 5.88229L4.76436 0H0L6.2466 8.896L0 16H1.41166L6.87244 9.78743L11.2356 16H16L9.52165 6.77486ZM7.58885 8.97371L6.95596 8.088L1.91986 1.04H4.08793L8.15117 6.728L8.78406 7.61371L14.0672 15.008H11.8991L7.58885 8.97371Z" fill="#F4EAD8" class="group-hover:fill-primaryColor group-hover:transition group-hover:ease-in-out group-hover:duration-500"/>
+                                </svg>
+                            </a>
+
+                            <a href="#" class="group border border-[#706D66] w-12 h-12 flex justify-center items-center rounded-xl transition ease-in-out duration-500 hover:bg-btnColor hover:transition hover:ease-in-out hover:duration-500">
+                               
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path fill-rule="evenodd" clip-rule="evenodd" d="M5.9432 5.5752H8.9144V7.0552C9.3424 6.204 10.44 5.4392 12.0888 5.4392C15.2496 5.4392 16 7.1336 16 10.2424V16H12.8V10.9504C12.8 9.18 12.372 8.1816 11.2824 8.1816C9.7712 8.1816 9.1432 9.2576 9.1432 10.9496V16H5.9432V5.5752ZM0.456 15.864H3.656V5.4392H0.456V15.864ZM4.1144 2.04C4.11452 2.30822 4.06132 2.57379 3.95791 2.82127C3.85449 3.06875 3.70292 3.29321 3.512 3.4816C3.12512 3.8661 2.60145 4.08132 2.056 4.08C1.51151 4.07963 0.989049 3.86496 0.6016 3.4824C0.411369 3.29337 0.260309 3.06866 0.157075 2.82115C0.0538412 2.57363 0.000463305 2.30818 0 2.04C0 1.4984 0.216 0.98 0.6024 0.5976C0.989508 0.214527 1.51219 -0.000239369 2.0568 2.00212e-07C2.6024 2.00212e-07 3.1256 0.2152 3.512 0.5976C3.8976 0.98 4.1144 1.4984 4.1144 2.04Z" fill="#F4EAD8" class="group-hover:fill-primaryColor group-hover:transition group-hover:ease-in-out group-hover:duration-500"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="xl:w-[595px] w-full grid lg:grid-cols-3 md:grid-cols-2 grid-cols-1 lg:gap-0 gap-7">
+                        <div class="w-auto">
+                            <h4 class="font-Host Grotesk font-normal text-24xl leading-32 text-spanColor tracking-[-0.03em]">Quick links</h4>
+                            <ul class="mt-6">
+                                <li><a href="index.html" class="font-Host Grotesk font-normal text-[#CCC6BC] text-base leading-6">Home</a></li>
+                                <li class="pt-4"><a href="about.html" class="font-Host Grotesk font-normal text-[#CCC6BC] text-base leading-6">About Us</a></li>
+                                <li class="pt-4"><a href="practice.html" class="font-Host Grotesk font-normal text-[#CCC6BC] text-base leading-6">Practice Area</a></li>
+                                <li class="pt-4"><a href="cases.html" class="font-Host Grotesk font-normal text-[#CCC6BC] text-base leading-6">Cases</a></li>
+                                <li class="pt-4"><a href="attorney.html" class="font-Host Grotesk font-normal text-[#CCC6BC] text-base leading-6">Attorneys</a></li>
+                            </ul>
+                        </div>
+                        <div class="w-auto">
+                            <h4 class="font-Host Grotesk font-normal text-24xl leading-32 text-spanColor tracking-[-0.03em]">Company</h4>
+                            <ul class="mt-6">
+                                <li><a href="blog.html" class="font-Host Grotesk font-normal text-[#CCC6BC] text-base leading-6">Blog</a></li>
+                                <li class="pt-4"><a href="contact.html" class="font-Host Grotesk font-normal text-[#CCC6BC] text-base leading-6">Contact Us</a></li>
+                            </ul>
+                        </div>
+                        <div class="xl:w-[209px] md:w-[290px] w-full">
+                            <h4 class="font-Host Grotesk font-normal text-24xl leading-32 text-spanColor tracking-[-0.03em]">Location</h4>
+                            <p class="pt-6 font-Host Grotesk font-normal text-[#CCC6BC] text-base leading-6"><span class="text-spanColor">Address: </span>123 Property Ave, Dream City, LC 56789, United States</p>
+                            <p class="pt-4 font-Host Grotesk font-normal text-[#CCC6BC] text-base leading-6"><span class="text-spanColor">Email: </span>info@demoemail.com</p>
+                            <p class="pt-4 font-Host Grotesk font-normal text-[#CCC6BC] text-base leading-6"><span class="text-spanColor">Phone: </span>+1 (800) 123-4567</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <hr class="border-b border-[#706D66]"/>
+            <div class="justify-between flex md:flex-row flex-col md:gap-0 gap-4 items-center py-7">
+                <p class="font-Host_Grotesk font-normal text-base leading-6 text-spanColor">&copy;2025 company all rights reserved.</p>
+                <a href="#" class="font-Host_Grotesk font-normal text-base leading-6 text-spanColor">Terms & conditions</a>
+                <a href="#" class="font-Host_Grotesk font-normal text-base leading-6 text-spanColor">Privacy policy</a>
+            </div>
+        </div>
+    </footer>
+    <!-- Footer Area End Here -->
+
+    <script src="assets/js/alpine.min.js" defer></script>
+    <script src="assets/js/script.js"></script>
+    <script src="assets/js/aos.js"></script>
+    <script src="assets/js/aos_script.js"></script>
+</body>
+</html>
